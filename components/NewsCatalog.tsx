@@ -1,0 +1,37 @@
+'use client';
+
+import React, { useState } from 'react';
+import { NEWS_TYPES, stories } from '@/lib/site-data';
+import { NewsCard } from './NewsCard';
+
+export function NewsCatalog() {
+  const [newsType, setNewsType] = useState<string>('All updates');
+
+  const selected = stories.filter(
+    (s) => newsType === 'All updates' || s.type === newsType,
+  );
+
+  return (
+    <>
+      <div className="chips" role="group" aria-label="News types">
+        {NEWS_TYPES.map((value) => (
+          <button
+            key={value}
+            type="button"
+            className="chip"
+            aria-pressed={newsType === value}
+            onClick={() => setNewsType(value)}
+          >
+            {value}
+          </button>
+        ))}
+      </div>
+      <div className="news-list">
+        {selected.map((story) => (
+          <NewsCard key={story.id} story={story} />
+        ))}
+      </div>
+    </>
+  );
+}
+
