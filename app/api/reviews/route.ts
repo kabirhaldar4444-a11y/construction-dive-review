@@ -1,4 +1,3 @@
-import { env } from 'cloudflare:workers';
 import { getChatGPTUser } from '../../chatgpt-auth';
 
 export const dynamic = 'force-dynamic';
@@ -13,6 +12,15 @@ function json(data: unknown, status = 200) {
 function validSubject(kind: string, subject: string) {
   return Object.hasOwn(subjects, kind) && subjects[kind].has(subject);
 }
+async function getD1(): Promise<D1Database | null> {
+  try {
+    const specifier = 'cloudflare:workers';
+    const mod = await import(/* webpackIgnore: true */ specifier);
+    return (mod as { env?: { DB?: D1Database } }).env?.DB ?? null;
+  } catch {
+    return null;
+  }
+}
 
 export async function GET(request: Request) {
   const params = new URL(request.url).searchParams;
@@ -21,12 +29,14 @@ export async function GET(request: Request) {
   if (!Object.hasOwn(subjects, kind) || (subject && !validSubject(kind, subject))) return json({error:'Unknown review category.'},400);
   const page = Number(params.get('page') || 1);
   if (!Number.isSafeInteger(page) || page < 1 || page > 100000) return json({error:'Invalid page.'},400);
-  const db = env.DB;
-  if (!db) return json({error:'The review database is unavailable.'},503);
   const user = await getChatGPTUser();
+  const size = 8;
+  const db = await getD1();
+  if (!db) {
+    return json({total:0, average:null, items:[], myReview:null, signedIn:Boolean(user), page, size});
+  }
   const where = subject ? 'kind = ? AND subject = ?' : 'kind = ?';
   const args = subject ? [kind, subject] : [kind];
-  const size = 8;
   const statements = [
     db.prepare('SELECT COUNT(*) AS total, ROUND(AVG(rating),1) AS average FROM reviews WHERE '+where).bind(...args),
     db.prepare('SELECT '+columns+', author_id = ? AS mine FROM reviews WHERE '+where+' ORDER BY updated_at DESC, id DESC LIMIT ? OFFSET ?').bind(user?.userId || '', ...args, size, (page-1)*size)
