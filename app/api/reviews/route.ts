@@ -1,10 +1,12 @@
 import { getChatGPTUser } from '../../chatgpt-auth';
 import { querySeedReviews } from '../../../lib/reviews-data';
 
+import { companies, projects } from '../../../lib/site-data';
+
 export const dynamic = 'force-dynamic';
 const subjects: Record<string, Set<string>> = {
-  customer: new Set(['atal-setu','fehmarnbelt','salesforce-tower','brenner','laguardia','elizabeth-line','bharatmala','jamnagar-refinery','gift-city']),
-  employee: new Set(['lt','vinci','webuild','clark','skanska','bechtel']),
+  customer: new Set(projects.map((p) => p.id)),
+  employee: new Set(companies.map((c) => c.id)),
 };
 function json(data: unknown, status = 200) {
   return Response.json(data, { status, headers: {'Cache-Control':'private, no-store','Vary':'Cookie'} });

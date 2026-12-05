@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { REGIONS, companies } from '@/lib/site-data';
+import { COMPANY_REGIONS, companies } from '@/lib/site-data';
 import { CompanyTile } from './CompanyTile';
 
 export function CompaniesCatalog() {
@@ -15,7 +15,7 @@ export function CompaniesCatalog() {
   return (
     <>
       <div className="chips" role="group" aria-label="Company regions">
-        {REGIONS.map((value) => (
+        {COMPANY_REGIONS.map((value) => (
           <button
             key={value}
             type="button"

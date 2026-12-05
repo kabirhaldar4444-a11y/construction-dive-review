@@ -1,3 +1,5 @@
+import { EXTRA_SEED_REVIEWS } from './reviews-extra';
+
 export type SeedReview = {
   id: number;
   authorId: string;
@@ -645,6 +647,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     body: 'Our regional fintech hub settled in quickly; automated waste collection and chilled-water plant reliability stand out compared with conventional office parks.',
     updatedAt: d('2026-09-03'),
   },
+  ...EXTRA_SEED_REVIEWS,
 ];
 
 export function querySeedReviews(
