@@ -3,7 +3,7 @@ import { querySeedReviews } from '../../../lib/reviews-data';
 
 export const dynamic = 'force-dynamic';
 const subjects: Record<string, Set<string>> = {
-  customer: new Set(['atal-setu','fehmarnbelt','salesforce-tower','brenner','laguardia','elizabeth-line']),
+  customer: new Set(['atal-setu','fehmarnbelt','salesforce-tower','brenner','laguardia','elizabeth-line','bharatmala','jamnagar-refinery','gift-city']),
   employee: new Set(['lt','vinci','webuild','clark','skanska','bechtel']),
 };
 function json(data: unknown, status = 200) {
