@@ -1,7 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
 import { Icon } from './Icons';
-import { SaveButton } from './SaveButton';
 import { companyById, formatDate, type Story } from '@/lib/site-data';
 
 export function NewsCard({ story }: { story: Story }) {
@@ -16,13 +15,26 @@ export function NewsCard({ story }: { story: Story }) {
           <Link href={`/story/${story.id}`}>{story.title}</Link>
         </h3>
         <p>{story.deck}</p>
-        <span className="news-company">
-          <Icon name="building" />
-          {companyById[story.company].name}
-        </span>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '12px',
+            marginTop: '14px',
+            flexWrap: 'wrap',
+          }}
+        >
+          <span className="news-company" style={{ marginTop: 0 }}>
+            <Icon name="building" />
+            {companyById[story.company].name}
+          </span>
+          <Link className="card-read-link" href={`/story/${story.id}`}>
+            Read more
+            <Icon name="arrow-right" />
+          </Link>
+        </div>
       </div>
-      <SaveButton type="story" id={story.id} title={story.title} />
     </article>
   );
 }
-

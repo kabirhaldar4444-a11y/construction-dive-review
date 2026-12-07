@@ -109,7 +109,7 @@ export function SearchDialog({
       }}
     >
       <div className="dialog-head">
-        <h2 id="search-heading">Search the journal</h2>
+        <h2 id="search-heading">Search Construction Review</h2>
         <button
           className="icon-button close-search"
           type="button"

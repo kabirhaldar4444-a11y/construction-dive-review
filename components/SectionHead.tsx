@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { Icon } from './Icons';
 
 export function SectionHead({
   title,
@@ -16,9 +17,9 @@ export function SectionHead({
       {href && label && (
         <Link className="section-link" href={href}>
           {label}
+          <Icon name="arrow-right" />
         </Link>
       )}
     </div>
   );
 }
-

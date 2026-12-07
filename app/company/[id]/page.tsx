@@ -38,18 +38,22 @@ export default async function CompanyPage({
   const relatedStories = stories.filter((s) => s.company === company.id);
 
   return (
-    <>
+    <div className="wrap page-shell">
       <Breadcrumb
         label="Companies"
         href="/companies"
         current={company.short}
       />
       <div className="profile-head">
-        <span className={`company-monogram m-${company.id}`}>
-          {company.mark}
+        <span className="company-logo-box company-logo-profile">
+          <img
+            className="company-logo-img"
+            src={company.logo}
+            alt={`${company.name} logo`}
+          />
         </span>
         <div>
-          <PageLead kicker="Company profile" title={company.name} />
+          <PageLead kicker="Company profile" title={company.name} compact />
           <span className="location">
             <Icon name="globe" />
             {company.country}
@@ -93,7 +97,6 @@ export default async function CompanyPage({
           </div>
         </section>
       )}
-    </>
+    </div>
   );
 }
-

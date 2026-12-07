@@ -6,7 +6,6 @@ import { Icon } from '@/components/Icons';
 import { NewsCard } from '@/components/NewsCard';
 import { PageLead } from '@/components/PageLead';
 import { ReaderReviews } from '@/components/ReaderReviews';
-import { SaveButton } from '@/components/SaveButton';
 import { SectionHead } from '@/components/SectionHead';
 import { companyById, projectById, projects, stories } from '@/lib/site-data';
 
@@ -38,7 +37,7 @@ export default async function ProjectPage({
   const relatedStories = stories.filter((s) => s.company === company.id);
 
   return (
-    <>
+    <div className="wrap page-shell">
       <Breadcrumb
         label="Project reviews"
         href="/projects"
@@ -50,14 +49,9 @@ export default async function ProjectPage({
             kicker="Project review"
             title={project.title}
             deck={project.deck}
+            compact
           />
         </div>
-        <SaveButton
-          type="project"
-          id={project.id}
-          title={project.title}
-          withText
-        />
       </div>
       <div className="byline">
         <span className="location">
@@ -100,7 +94,7 @@ export default async function ProjectPage({
             </section>
           ))}
         </article>
-        <aside className="facts">
+        <aside className="facts" id="project-facts">
           <h2>Project facts</h2>
           <dl>
             {project.facts.map(([k, v]) => (
@@ -141,7 +135,6 @@ export default async function ProjectPage({
           </div>
         </section>
       )}
-    </>
+    </div>
   );
 }
-

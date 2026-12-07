@@ -1,21 +1,20 @@
 import type { Metadata, Viewport } from 'next';
-import './span-review.css';
-import { SavedProvider } from '@/components/SavedProvider';
+import './construction-review.css';
 import { SiteFooter } from '@/components/SiteFooter';
 import { SiteHeader } from '@/components/SiteHeader';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Span Review — The Construction Brief',
-    template: '%s | Span Review',
+    default: 'Construction Review — The Construction Brief',
+    template: '%s | Construction Review',
   },
   description:
-    'Span Review covers the engineering, delivery, and companies behind construction projects around the world. Explore project reviews, company profiles, news, and plans.',
+    'Construction Review covers the engineering, delivery, and companies behind construction projects around the world. Explore project reviews, company profiles, news, and plans.',
   icons: { icon: '/assets/mark.svg' },
 };
 
 export const viewport: Viewport = {
-  themeColor: '#192529',
+  themeColor: '#317371',
 };
 
 export default function RootLayout({
@@ -29,13 +28,11 @@ export default function RootLayout({
         <a className="skip" href="#main">
           Skip to content
         </a>
-        <SavedProvider>
-          <SiteHeader />
-          <main className="wrap" id="main" tabIndex={-1}>
-            {children}
-          </main>
-          <SiteFooter />
-        </SavedProvider>
+        <SiteHeader />
+        <main id="main" tabIndex={-1}>
+          {children}
+        </main>
+        <SiteFooter />
       </body>
     </html>
   );

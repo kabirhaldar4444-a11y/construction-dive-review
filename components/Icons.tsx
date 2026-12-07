@@ -13,7 +13,12 @@ export type IconName =
   | 'building'
   | 'layers'
   | 'check'
-  | 'book';
+  | 'book'
+  | 'arrow-right'
+  | 'star'
+  | 'shield'
+  | 'users'
+  | 'mail';
 
 export function Icon({ name }: { name: IconName }) {
   return (
@@ -23,7 +28,7 @@ export function Icon({ name }: { name: IconName }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth={1.65}
+      strokeWidth={1.75}
       strokeLinecap="round"
       strokeLinejoin="round"
     >
@@ -76,7 +81,32 @@ export function Icon({ name }: { name: IconName }) {
       {name === 'book' && (
         <path d="M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM4 17h15M8 8h7M8 11h5" />
       )}
+      {name === 'arrow-right' && (
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      )}
+      {name === 'star' && (
+        <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z" />
+      )}
+      {name === 'shield' && (
+        <>
+          <path d="M12 3 4.5 6.5v5.3c0 4.9 3.2 8.9 7.5 10.2 4.3-1.3 7.5-5.3 7.5-10.2V6.5z" />
+          <path d="m9 12 2 2 4-4" />
+        </>
+      )}
+      {name === 'users' && (
+        <>
+          <circle cx="9" cy="8.5" r="3" />
+          <path d="M3.5 19.5a5.5 5.5 0 0 1 11 0" />
+          <circle cx="16.5" cy="9.5" r="2.3" />
+          <path d="M16.5 14a4.5 4.5 0 0 1 4 4.5" />
+        </>
+      )}
+      {name === 'mail' && (
+        <>
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <path d="m4 7 8 6 8-6" />
+        </>
+      )}
     </svg>
   );
 }
-

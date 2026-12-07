@@ -4,7 +4,6 @@ import { notFound } from 'next/navigation';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { PageLead } from '@/components/PageLead';
 import { ProjectCard } from '@/components/ProjectCard';
-import { SaveButton } from '@/components/SaveButton';
 import {
   companyById,
   formatDate,
@@ -40,11 +39,10 @@ export default async function StoryPage({
   const project = projectById[story.project];
 
   return (
-    <>
+    <div className="wrap page-shell">
       <Breadcrumb label="News & plans" href="/news" current={story.tag} />
       <div className="article-top">
-        <PageLead kicker={story.tag} title={story.title} />
-        <SaveButton type="story" id={story.id} title={story.title} withText />
+        <PageLead kicker={story.tag} title={story.title} compact />
       </div>
       <div className="byline">
         <time dateTime={story.date}>{formatDate(story.date)}</time>
@@ -55,7 +53,7 @@ export default async function StoryPage({
         <article className="prose">
           <p className="intro">{story.deck}</p>
           <p>{story.body}</p>
-          <section>
+          <section className="assessment">
             <h2>{story.type === 'Plans' ? 'The plan' : 'What follows'}</h2>
             <p>{story.outlook}</p>
           </section>
@@ -65,7 +63,6 @@ export default async function StoryPage({
           <ProjectCard project={project} />
         </aside>
       </div>
-    </>
+    </div>
   );
 }
-

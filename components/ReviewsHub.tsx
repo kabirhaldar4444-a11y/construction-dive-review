@@ -4,6 +4,8 @@ import React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { companies, projects } from '@/lib/site-data';
+import { Icon } from './Icons';
+import { NewsletterBanner } from './NewsletterBanner';
 import { PageLead } from './PageLead';
 import { ReaderReviews } from './ReaderReviews';
 
@@ -31,11 +33,11 @@ export function ReviewsHub({
   const validSubject = options.some(([id]) => id === subject) ? subject : '';
 
   return (
-    <>
+    <div className="wrap page-shell">
       <PageLead
         kicker="Community desk"
         title="Reader reviews"
-        deck="Explore project experiences from customers and workplace feedback from employees."
+        deck="Explore verified project experiences from clients and workplace perspectives from construction teams worldwide."
       />
       <div className="community-filters">
         <div className="chips" role="group" aria-label="Review type">
@@ -47,13 +49,14 @@ export function ReviewsHub({
                 aria-current={safeKind === key ? 'page' : undefined}
                 href={`/reviews/${key}`}
               >
+                <Icon name={key === 'customer' ? 'star' : 'users'} />
                 {label}
               </Link>
             ),
           )}
         </div>
         <label className="select-label">
-          {safeKind === 'customer' ? 'Project' : 'Company'}
+          <span>{safeKind === 'customer' ? 'Filter by project' : 'Filter by company'}</span>
           <select
             id="review-subject-filter"
             value={validSubject}
@@ -74,7 +77,7 @@ export function ReviewsHub({
         </label>
       </div>
       <ReaderReviews kind={safeKind} subject={validSubject} />
-    </>
+      <NewsletterBanner />
+    </div>
   );
 }
-

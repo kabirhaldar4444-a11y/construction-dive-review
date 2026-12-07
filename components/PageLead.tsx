@@ -4,13 +4,17 @@ export function PageLead({
   kicker,
   title,
   deck,
+  compact = false,
 }: {
   kicker: string;
   title: string;
   deck?: string;
+  compact?: boolean;
 }) {
   return (
-    <div className="page-lead">
+    <div
+      className={`page-lead page-lead-banner${compact ? ' is-compact' : ''}`}
+    >
       <p className="eyebrow">
         <i />
         {kicker}
@@ -20,4 +24,3 @@ export function PageLead({
     </div>
   );
 }
-

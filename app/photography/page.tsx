@@ -9,9 +9,9 @@ export const metadata: Metadata = {
 
 export default function PhotographyPage() {
   return (
-    <>
+    <div className="wrap page-shell">
       <div className="crumb">
-        <Link href="/">Span Review home</Link>
+        <Link href="/">Construction Review home</Link>
       </div>
       <PageLead
         kicker="Credits"
@@ -51,7 +51,6 @@ export default function PhotographyPage() {
           </li>
         ))}
       </ul>
-    </>
+    </div>
   );
 }
-

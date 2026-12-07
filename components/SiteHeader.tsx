@@ -4,12 +4,10 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Icon } from './Icons';
-import { useSaved } from './SavedProvider';
 import { SearchDialog } from './SearchDialog';
 
 export function SiteHeader() {
   const pathname = usePathname() || '/';
-  const { saved } = useSaved();
   const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
 
@@ -26,8 +24,8 @@ export function SiteHeader() {
             ? 'news'
             : pathname.startsWith('/reviews')
               ? 'reviews'
-              : pathname.startsWith('/saved')
-                ? 'saved'
+              : pathname.startsWith('/about')
+                ? 'about'
                 : '';
 
   useEffect(() => {
@@ -64,29 +62,30 @@ export function SiteHeader() {
           <Link
             className="brand"
             href="/"
-            aria-label="Span Review home"
+            aria-label="Construction Review home"
             onClick={() => setMenuOpenPath(null)}
           >
-            <img src="/assets/mark.svg" alt="" width={44} height={44} />
+            <img src="/assets/mark.svg" alt="" width={40} height={40} />
             <span>
-              <b>SPAN REVIEW</b>
-              <small>CONSTRUCTION JOURNAL</small>
+              <b>CONSTRUCTION REVIEW</b>
+              <small>BUILD • REVIEW • GROW</small>
             </span>
           </Link>
+
           <nav aria-label="Main navigation" id="primary-nav">
             <Link
               href="/"
               aria-current={activeTab === 'overview' ? 'page' : undefined}
               onClick={() => setMenuOpenPath(null)}
             >
-              Overview
+              Home
             </Link>
             <Link
               href="/projects"
               aria-current={activeTab === 'projects' ? 'page' : undefined}
               onClick={() => setMenuOpenPath(null)}
             >
-              Project reviews
+              Projects
             </Link>
             <Link
               href="/companies"
@@ -96,41 +95,40 @@ export function SiteHeader() {
               Companies
             </Link>
             <Link
-              href="/news"
-              aria-current={activeTab === 'news' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              News &amp; plans
-            </Link>
-            <Link
               href="/reviews"
               aria-current={activeTab === 'reviews' ? 'page' : undefined}
               onClick={() => setMenuOpenPath(null)}
             >
-              Reader reviews
+              Reviews
+            </Link>
+            <Link
+              href="/news"
+              aria-current={activeTab === 'news' ? 'page' : undefined}
+              onClick={() => setMenuOpenPath(null)}
+            >
+              News &amp; Insights
+            </Link>
+            <Link
+              href="/about"
+              aria-current={activeTab === 'about' ? 'page' : undefined}
+              onClick={() => setMenuOpenPath(null)}
+            >
+              About
             </Link>
           </nav>
+
           <div className="tools">
             <button
               type="button"
-              className="search-toggle icon-button"
-              aria-label="Search the journal"
+              className="search-toggle search-pill-btn"
+              aria-label="Search Construction Review"
+              title="Search (press /)"
               onClick={() => setSearchOpen(true)}
             >
               <Icon name="search" />
+              <span>Search</span>
+              <kbd>/</kbd>
             </button>
-            <span className="tool-divider" />
-            <Link
-              href="/saved"
-              className="saved-nav"
-              aria-label="Saved articles"
-              aria-current={activeTab === 'saved' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              <Icon name="bookmark" />
-              <span>Saved</span>
-              {saved.length > 0 && <b className="saved-count">{saved.length}</b>}
-            </Link>
             <button
               type="button"
               className="menu-toggle icon-button"

@@ -1,5 +1,5 @@
 import vinext from "vinext";
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import hostingConfig from "./.openai/hosting.json";
 import { readExecutionProfile } from "./scripts/execution-profile.mjs";
 import { configureToolEnvironment } from "./scripts/tool-environment.mjs";
@@ -53,6 +53,36 @@ export default defineConfig(async ({ command }) => {
         : {}),
     },
     plugins: [
+      {
+        name: "fix-vinext-windows-navigation-chunk",
+        enforce: "post",
+        configResolved(config) {
+          const clientBuild = config.environments?.client?.build;
+          const rolldownOpts = clientBuild?.rolldownOptions;
+          if (!rolldownOpts) return;
+          rolldownOpts.preserveEntrySignatures = "allow-extension";
+          const output = rolldownOpts.output;
+          if (output && !Array.isArray(output)) {
+            output.minifyInternalExports = false;
+            if (output.codeSplitting && typeof output.codeSplitting === "object") {
+              const origGroups = output.codeSplitting.groups ?? [];
+              output.codeSplitting.groups = [
+                {
+                  name(id: string) {
+                    const normalized = id.replace(/\\/g, "/");
+                    if (normalized.includes("/node_modules/vinext/dist/shims/navigation.js")) {
+                      return "vinext-navigation";
+                    }
+                    return null;
+                  },
+                  minSize: 0,
+                },
+                ...origGroups,
+              ];
+            }
+          }
+        },
+      } satisfies Plugin,
       vinext(),
       sites({ mockAuth: !managedLinux }),
       connectorPreview(),
