@@ -11,7 +11,9 @@ export type Sector =
   | 'Power & Energy'
   | 'Airports'
   | 'Data centers'
-  | 'Oil, Gas & LNG';
+  | 'Oil, Gas & LNG'
+  | 'Transport & Ports'
+  | 'Smart Cities';
 
 export type Company = {
   id: string;
@@ -70,18 +72,22 @@ export const HOME_SECTORS = [
   'Editor’s picks',
   'Industrial',
   'Power & Energy',
+  'Oil, Gas & LNG',
+  'Transport & Ports',
+  'Smart Cities',
   'Airports',
   'Data centers',
-  'Oil, Gas & LNG',
 ] as const;
 
 export const PROJECT_SECTORS = [
   'All sectors',
   'Industrial',
   'Power & Energy',
+  'Oil, Gas & LNG',
+  'Transport & Ports',
+  'Smart Cities',
   'Airports',
   'Data centers',
-  'Oil, Gas & LNG',
 ] as const;
 
 export const REGIONS = [
@@ -101,7 +107,10 @@ export const NEWS_TYPES = ['All updates', 'News', 'Plans'] as const;
 export const HOME_PICKED_IDS = [
   'tata-semiconductor-dholera',
   'agratas-gigafactory-sanand',
-  'new-terminal-one-jfk',
+  'jamnagar-refinery-expansion',
+  'gift-city-gujarat',
+  'bharatmala-pariyojana',
+  'vadhavan-port-development',
 ] as const;
 
 export const companies: Company[] = [
@@ -249,6 +258,54 @@ export const companies: Company[] = [
     bio: 'Italian energy engineering and construction contractor Saipem executes large-scale onshore gas processing, compression plants, and subsea developments worldwide.',
     role: 'Through the Saipem NSH JV, Saipem is executing the EUR 900 million (Saipem share) EPC contract for Saudi Aramco’s Uthmaniyah Gas Compression Plant in Saudi Arabia.',
   },
+  {
+    id: 'larsen-toubro',
+    name: 'Larsen & Toubro (L&T)',
+    short: 'L&T',
+    country: 'India',
+    region: 'Asia',
+    mark: 'LT',
+    logo: '/assets/logos/larsen-toubro.svg',
+    focus: 'Highways, expressways & heavy civil EPC',
+    bio: 'Mumbai-headquartered engineering conglomerate Larsen & Toubro is one of India’s premier highway, expressway, bridge, and heavy civil EPC contractors across national transport corridors.',
+    role: 'Active across India’s highway and expressway sector alongside peer contractors Dilip Buildcon, IRB Infrastructure, PNC Infratech, Ashoka Buildcon, G R Infraprojects, and J. Kumar Infraprojects.',
+  },
+  {
+    id: 'psp-projects',
+    name: 'PSP Projects Limited',
+    short: 'PSP Projects',
+    country: 'India',
+    region: 'Asia',
+    mark: 'PS',
+    logo: '/assets/logos/psp-projects.png',
+    focus: 'Institutional, commercial & smart-city building EPC',
+    bio: 'Ahmedabad-based multidisciplinary construction firm PSP Projects Limited delivers industrial, commercial, residential, and institutional building contracts across Gujarat and India.',
+    role: 'Confirmed civil structure and finishing contractor for Brigade Group’s BIFC-2 building at GIFT City under an approximately ₹107.1 crore contract with a 24-month completion schedule.',
+  },
+  {
+    id: 'itd-cementation',
+    name: 'ITD Cementation (Cemindia)',
+    short: 'ITD Cementation',
+    country: 'India',
+    region: 'Asia',
+    mark: 'IT',
+    logo: '/assets/logos/itd-cementation.jpg',
+    focus: 'Marine structures, reclamation & port EPC',
+    bio: 'ITD Cementation India Limited (now Cemindia Projects Limited) is a specialist marine, foundation, metro, and port infrastructure EPC contractor with decades of coastal engineering experience in India.',
+    role: 'Confirmed marine package contractor delivering nearshore reclamation and shore protection works worth ₹1,648 crore for Vadhavan Port Project Limited (VPPL) in Maharashtra.',
+  },
+  {
+    id: 'j-kumar',
+    name: 'J. Kumar Infraprojects',
+    short: 'J. Kumar Infra',
+    country: 'India',
+    region: 'Asia',
+    mark: 'JK',
+    logo: '/assets/logos/j-kumar.png',
+    focus: 'Expressways, bridges & urban connectivity EPC',
+    bio: 'Mumbai-based infrastructure contractor J. Kumar Infraprojects executes metro rail, elevated highways, access-controlled expressways, and road-bridge packages across India.',
+    role: 'In JV with Shinde Developers Pvt. Ltd., J. Kumar Infraprojects holds the ₹2,360 crore contract for the Vadhavan Port access-controlled connectivity expressway and participates in Indian highway construction.',
+  },
 ];
 
 export const projects: Project[] = [
@@ -319,6 +376,146 @@ export const projects: Project[] = [
       [
         'Our assessment',
         'Completing the 105,000 m² heavy steel superstructure early clears the critical path for precision cell-manufacturing line installation, humidity-controlled dry rooms, and high-voltage plant commissioning ahead of 2027 production.',
+      ],
+    ],
+  },
+  {
+    id: 'jamnagar-refinery-expansion',
+    title: 'Reliance Jamnagar Refinery Expansion',
+    company: 'bechtel',
+    subcontractor: 'clark',
+    sector: 'Oil, Gas & LNG',
+    region: 'Asia',
+    place: 'Jamnagar, Gujarat, India',
+    status: 'Multi-phase expansion',
+    image: 'jamnagar-refinery-expansion.jpg',
+    alt: 'Reliance Industries Jamnagar integrated refining and petrochemical complex illuminated at dusk in Gujarat',
+    deck: 'Multi-phase expansion of crude refining, ethylene/propylene, gasification, paraxylene, and petrochemical utilities at Reliance Industries’ Jamnagar complex.',
+    facts: [
+      ['Project owner', 'Reliance Industries Limited (RIL)'],
+      ['Project type', 'Refinery & petrochemical capacity expansion'],
+      ['Investment', 'Phase-dependent (new ₹85,000 Cr proposal separate)'],
+      ['Confirmed engineering / EPC', 'Bechtel (EPC coord.) · Bantrel · Siemens (J3)'],
+      ['Scope highlights', 'Refining, gasification, ethylene, paraxylene & polymers'],
+    ],
+    intro: 'Reliance Industries Limited operates one of the world’s largest integrated refining and petrochemical complexes at Jamnagar, Gujarat, expanded across multiple phases spanning crude refining, gasification, polymers, and associated power utilities.',
+    sections: [
+      [
+        'Expansion phases & J3 integration',
+        'Development across the complex includes crude oil refining capacity expansion, petrochemical manufacturing units, increased ethylene and propylene output, petroleum coke gasification facilities, expanded paraxylene and polymer production, and associated power and utilities. Earlier landmark expansion under the J3 project deepened refinery-to-petrochemical integration.',
+      ],
+      [
+        'Owner, EPC & contractor distinction',
+        'Reliance Industries Limited (RIL) is project owner and developer. Bechtel delivered engineering, project management, and EPC coordination for earlier refinery expansion, Bantrel handled detailed engineering for refinery units, and Siemens Limited supplied steam turbine generation equipment for J3, with Clark Construction noted as specialist structural and civil subcontractor. Bechtel and Bantrel apply to earlier expansion phases rather than every new package, and historical projects should be distinguished from the recently proposed ₹85,000 crore expansion.',
+      ],
+      [
+        'Our assessment',
+        'Distinguishing phase-specific EPC, detailed engineering, and equipment OEM responsibilities across the Jamnagar complex clarifies contractor attribution between historical J3 deliveries and emerging expansion packages.',
+      ],
+    ],
+  },
+  {
+    id: 'gift-city-gujarat',
+    title: 'GIFT City – Gujarat International Finance Tec-City',
+    company: 'psp-projects',
+    subcontractor: 'clark',
+    sector: 'Smart Cities',
+    region: 'Asia',
+    place: 'Between Ahmedabad and Gandhinagar, Gujarat, India',
+    status: 'Multi-developer build',
+    image: 'gift-city-gujarat.jpg',
+    alt: 'GIFT City commercial financial towers and illuminated smart-city streetscape between Ahmedabad and Gandhinagar',
+    deck: 'An 886-acre greenfield smart financial district and India’s first operational IFSC with underground utility tunnels, district cooling, and automated waste systems.',
+    facts: [
+      ['Overall developer', 'GIFT City Company Limited (GIFTCL)'],
+      ['Master plan area', '~886 acres (India’s first operational IFSC)'],
+      ['Confirmed package contractor', 'PSP Projects Ltd. — BIFC-2 (₹107.1 Cr · 24 months)'],
+      ['BIFC-2 client / developer', 'Brigade Group'],
+      ['Core smart infrastructure', 'Utility tunnels, district cooling & automated waste'],
+    ],
+    intro: 'Situated between Ahmedabad and Gandhinagar, Gujarat International Finance Tec-City (GIFT City) is India’s first operational International Financial Services Centre (IFSC), master-planned across approximately 886 acres as a global financial and technology hub.',
+    sections: [
+      [
+        'Urban utilities & smart-city components',
+        'District-wide engineering integrates commercial office towers and financial institution headquarters alongside residential buildings, hotels, bridges, public transport connectivity, underground utility tunnels, centralized district cooling, automated vacuum waste collection, water supply, sewage treatment, and smart power distribution.',
+      ],
+      [
+        'Developers & package contractors',
+        'GIFT City Company Limited (GIFTCL) serves as overall project developer across a multi-developer ecosystem—there is no single city-wide construction contractor, as separate developers execute individual plots and infrastructure packages. For the BIFC-2 commercial building developed by Brigade Group, PSP Projects Limited holds an approximately ₹107.1 crore civil structure and finishing contract on a reported 24-month schedule, alongside Clark Construction as specialist structural and civil subcontractor.',
+      ],
+      [
+        'Our assessment',
+        'Pairing city-wide underground utility tunnels and district cooling with parcel-level EPC awards enables concurrent vertical tower construction without tearing up finished roadways.',
+      ],
+    ],
+  },
+  {
+    id: 'bharatmala-pariyojana',
+    title: 'Bharatmala Pariyojana – Highway Network',
+    company: 'larsen-toubro',
+    subcontractor: 'clark',
+    sector: 'Transport & Ports',
+    region: 'Asia',
+    place: 'Pan-India Highway Corridors, India',
+    status: '21,597 km completed (Nov 2025)',
+    image: 'bharatmala-pariyojana.jpg',
+    alt: 'Multi-lane divided concrete expressway corridor and median representing India’s Bharatmala national highway network',
+    deck: 'India’s national highway programme spanning 26,425 km awarded (₹8.54 lakh crore) and 21,597 km completed as of November 2025 across EPC, HAM, and BOT packages.',
+    facts: [
+      ['Implementing / executing', 'MoRTH · NHAI & executing agencies (Oct 2017)'],
+      ['Phase-I planned / original cost', '34,800 km · ₹5.35 lakh crore original estimate'],
+      ['Awarded & cost (30 Nov 2025)', '26,425 km awarded (~₹8.54 lakh crore capital cost)'],
+      ['Completed & contract mix', '21,597 km done · 14,748 EPC / 11,269 HAM / 408 BOT'],
+      ['Major highway contractors', 'L&T, Dilip Buildcon, IRB, PNC, Ashoka, GR Infra, J. Kumar'],
+    ],
+    intro: 'Approved in October 2017 by the Ministry of Road Transport and Highways (MoRTH) and executed through NHAI and partner agencies, Bharatmala Pariyojana Phase I upgrades national logistics efficiency across a 34,800 km planned network.',
+    sections: [
+      [
+        'Corridor components & MoRTH progress',
+        'The programme spans economic corridors, inter-corridor and feeder roads, national corridor efficiency upgrades, greenfield expressways, international and border roads, coastal corridors, port connectivity highways, and residual NHDP works. As of 30 November 2025, 26,425 km have been awarded (14,748 km EPC, 11,269 km HAM, and 408 km BOT Toll) at an estimated capital cost of ₹8.54 lakh crore, with 21,597 km already completed.',
+      ],
+      [
+        'Multi-package contractor landscape',
+        'Bharatmala is executed across hundreds of individual tenders rather than a single contractor award. Major firms active in India’s highway sector include Larsen & Toubro (L&T), Dilip Buildcon Limited, IRB Infrastructure Developers, PNC Infratech, Ashoka Buildcon, G R Infraprojects, and J. Kumar Infraprojects—alongside specialist structural and civil subcontractor Clark Construction—though individual corridor package awards must be verified per stretch.',
+      ],
+      [
+        'Our assessment',
+        'With over 81% of awarded Phase-I kilometres completed by November 2025, high-speed corridor geometry and HAM/EPC risk-sharing continue to compress freight transit times across industrial clusters and ports.',
+      ],
+    ],
+  },
+  {
+    id: 'vadhavan-port-development',
+    title: 'Vadhavan Port Development',
+    company: 'itd-cementation',
+    subcontractor: 'clark',
+    sector: 'Transport & Ports',
+    region: 'Asia',
+    place: 'Vadhavan, Palghar, Maharashtra, India',
+    status: 'Contracts awarded & bidding',
+    image: 'vadhavan-port-development.jpg',
+    alt: 'Deep-draft Indian container port terminals, trestle access bridges, and ship-to-shore cranes operated under JNPA oversight',
+    deck: 'A ₹76,220 crore all-weather deep-draft port designed for ~298 MTPA cargo capacity, led by ITD Cementation marine reclamation and J. Kumar–Shinde expressway packages.',
+    facts: [
+      ['Owner & promoters', 'Vadhavan Port Project Ltd. (JNPA & MMB)'],
+      ['Estimated cost & capacity', '₹76,220 crore · ~298 million tonnes / annum'],
+      ['Marine reclamation award', 'ITD Cementation (Cemindia) — ₹1,648 crore'],
+      ['Port expressway award', 'J. Kumar Infra + Shinde Developers JV — ₹2,360 crore'],
+      ['Major bid-stage packages', '₹5,111 Cr breakwater · ~₹19,238.57 Cr HAM reclamation'],
+    ],
+    intro: 'Developed by Vadhavan Port Project Limited (VPPL), promoted jointly by Jawaharlal Nehru Port Authority (JNPA) and Maharashtra Maritime Board (MMB) in Palghar district, Vadhavan Port will create an all-weather deep-draft western coast gateway rated for ~298 million tonnes per annum.',
+    sections: [
+      [
+        'Deep-draft marine & connectivity scope',
+        'Engineering scope encompasses offshore and nearshore breakwaters, extensive land reclamation and shore protection bunds, deep-draft navigation dredging, modern container terminals and cargo berths, port utilities, and dedicated road and rail corridors.',
+      ],
+      [
+        'Confirmed contractors & active tenders',
+        'Public VPPL documents distinguish package awards clearly: ITD Cementation India Limited (now Cemindia Projects Limited) holds the confirmed ₹1,648 crore nearshore reclamation and shore protection package, whereas the J. Kumar Infraprojects Ltd. + Shinde Developers Pvt. Ltd. JV is contracted separately for the ₹2,360 crore access-controlled connectivity expressway (with Clark Construction noted as specialist structural and civil subcontractor). Two larger marine packages—₹5,111 crore offshore breakwater (technical bid evaluation) and ~₹19,238.57 crore HAM offshore reclamation and protection bund—remain in active bidding.',
+      ],
+      [
+        'Our assessment',
+        'Sequencing early nearshore reclamation and dedicated expressway access alongside multi-thousand-crore offshore breakwater procurement de-risks deep-draft terminal buildout along India’s western maritime corridor.',
       ],
     ],
   },
@@ -809,11 +1006,63 @@ export const stories: Story[] = [
     body: 'The Saipem NSH JV has started construction on Saudi Aramco’s new Uthmaniyah Gas Compression Plant in Saudi Arabia’s Eastern Province under the National EPC Champion Program.',
     outlook: 'Engineering and field construction are scheduled over approximately 42 months to bolster gas system pressure and capacity.',
   },
+  {
+    id: 'vadhavan-port-package-awards',
+    company: 'itd-cementation',
+    project: 'vadhavan-port-development',
+    date: '2026-12-03',
+    tag: 'Marine EPC award',
+    type: 'News',
+    title: 'VPPL advances Vadhavan Port with ITD Cementation marine and J. Kumar expressway awards',
+    deck: 'Confirmed ₹1,648 Cr reclamation and ₹2,360 Cr highway packages move forward ahead of mega breakwater bids.',
+    body: 'Vadhavan Port Project Limited (JNPA and MMB) has locked in ITD Cementation India Limited (now Cemindia Projects) for the ₹1,648 crore nearshore reclamation and shore protection package alongside the ₹2,360 crore J. Kumar Infraprojects–Shinde Developers access expressway contract.',
+    outlook: 'Evaluation continues for the ₹5,111 crore offshore breakwater and ~₹19,238.57 crore HAM offshore reclamation tenders.',
+  },
+  {
+    id: 'bharatmala-nov-2025-progress',
+    company: 'larsen-toubro',
+    project: 'bharatmala-pariyojana',
+    date: '2026-11-30',
+    tag: 'Corridor update',
+    type: 'News',
+    title: 'Bharatmala Pariyojana reaches 21,597 km completed out of 26,425 km awarded',
+    deck: 'MoRTH reports ₹8.54 lakh crore in awarded highway capital works across EPC, HAM, and BOT Toll models.',
+    body: 'Ministry of Road Transport and Highways figures show Bharatmala Phase I has awarded 14,748 km under EPC, 11,269 km under HAM, and 408 km under BOT Toll across India’s national freight and expressway corridors.',
+    outlook: 'Major highway EPC and HAM builders continue closing inter-corridor, border, coastal, and port-link gaps toward the 34,800 km programme target.',
+  },
+  {
+    id: 'gift-city-psp-bifc2',
+    company: 'psp-projects',
+    project: 'gift-city-gujarat',
+    date: '2026-10-28',
+    tag: 'Smart city contract',
+    type: 'Plans',
+    title: 'PSP Projects executes Brigade Group’s BIFC-2 commercial package at GIFT City',
+    deck: '₹107.1 crore 24-month civil structure contract integrates into GIFTCL’s 886-acre smart district utilities.',
+    body: 'Across India’s first operational IFSC between Ahmedabad and Gandhinagar, PSP Projects Limited is delivering civil structure and finishing works for BIFC-2 alongside district-wide utility tunnels, district cooling, and automated waste systems.',
+    outlook: 'Multi-developer vertical builds continue scaling commercial office, fintech, and hospitality capacity inside GIFT City.',
+  },
+  {
+    id: 'jamnagar-refinery-integration',
+    company: 'bechtel',
+    project: 'jamnagar-refinery-expansion',
+    date: '2026-10-12',
+    tag: 'Petrochemicals',
+    type: 'Plans',
+    title: 'Reliance Jamnagar complex highlights multi-phase refining and petrochemical EPC lineage',
+    deck: 'Distinguishing Bechtel, Bantrel, and Siemens J3 scopes from newly proposed ₹85,000 crore expansion plans.',
+    body: 'Reliance Industries Limited’s Jamnagar complex integrates crude refining, ethylene/propylene cracking, coke gasification, paraxylene, and polymers across successive phases with documented engineering roles for Bechtel, Bantrel, and Siemens Limited.',
+    outlook: 'Clear attribution between completed historical expansion packages and newly proposed investments frames upcoming contractor tenders.',
+  },
 ];
 
 export const photographyCredits: PhotographyCredit[] = [
   { id: 'tata-semiconductor-dholera', image: 'tata-semiconductor-dholera.jpg', title: 'Tata Semiconductor Fabrication Facility, Dholera', credit: 'Editorial architectural illustration generated for Construction Review.' },
   { id: 'agratas-gigafactory-sanand', image: 'agratas-gigafactory-sanand.jpg', title: 'Agratas Battery Gigafactory, Sanand', credit: 'Editorial architectural illustration generated for Construction Review.' },
+  { id: 'jamnagar-refinery-expansion', image: 'jamnagar-refinery-expansion.jpg', title: 'Reliance Industries Jamnagar Refinery Complex', credit: 'Reliance Industries via Wikimedia Commons.', originalUrl: 'https://commons.wikimedia.org/wiki/File:Jamnagar_Refinery.jpg', licenseName: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  { id: 'gift-city-gujarat', image: 'gift-city-gujarat.jpg', title: 'GIFT City towers and smart infrastructure, Gujarat', credit: 'Photographed by Pooja T S.', originalUrl: 'https://commons.wikimedia.org/wiki/File:Gift_City.jpg', licenseName: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  { id: 'bharatmala-pariyojana', image: 'bharatmala-pariyojana.jpg', title: 'Divided multi-lane concrete highway corridor in India', credit: 'Photographed by Viraj Paripatyadar.', originalUrl: 'https://commons.wikimedia.org/wiki/File:Mumbai_Highway.jpg', licenseName: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
+  { id: 'vadhavan-port-development', image: 'vadhavan-port-development.jpg', title: 'Deep-draft Indian container terminal under JNPA oversight', credit: 'Photographed by Event Horizon 299792.', originalUrl: 'https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg', licenseName: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
   { id: 'new-terminal-one-jfk', image: 'new-terminal-one-jfk.jpg', title: 'New Terminal One (NTO), John F. Kennedy Airport, New York', credit: 'Sourced via Wikimedia Commons.', originalUrl: 'https://commons.wikimedia.org/wiki/File:New_Terminal_One_(NTO),_John_F._Kennedy_Airport_(JFK),_New_York_City,_New_York_(USA)_(54742642851).jpg' },
   { id: 'justified-data-campus', image: 'justified-data-campus.jpg', title: 'Hyperscale data center campus buildings', credit: 'Photographed by Theodore Christopher.', originalUrl: 'https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg', licenseName: 'CC0 1.0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' },
   { id: 'panattoni-fortaco-gliwice', image: 'panattoni-fortaco-gliwice.jpg', title: 'Panattoni Fortaco facility, Gliwice (Knurów)', credit: 'Official project photograph via Kajima Poland.', originalUrl: 'https://kajima.pl/wp-content/uploads/2024/09/1_Fortaco-Gliwice-Knurow_2024.jpg' },

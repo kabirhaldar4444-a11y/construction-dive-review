@@ -1,6 +1,6 @@
 export type RatingSummary = { avg: number; count: number };
 
-export const TOTAL_REVIEWS = 72;
+export const TOTAL_REVIEWS = 96;
 
 export const customerRatingByProject: Record<string, RatingSummary> = {
   "tata-semiconductor-dholera": {
@@ -48,6 +48,22 @@ export const customerRatingByProject: Record<string, RatingSummary> = {
     "count": 3
   },
   "uthmaniyah-gas-plant": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "jamnagar-refinery-expansion": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "gift-city-gujarat": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "bharatmala-pariyojana": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "vadhavan-port-development": {
     "avg": 4.7,
     "count": 3
   }
@@ -100,6 +116,22 @@ export const employeeRatingByCompany: Record<string, RatingSummary> = {
   },
   "saipem": {
     "avg": 4.3,
+    "count": 3
+  },
+  "larsen-toubro": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "psp-projects": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "itd-cementation": {
+    "avg": 4.7,
+    "count": 3
+  },
+  "j-kumar": {
+    "avg": 4.7,
     "count": 3
   }
 };

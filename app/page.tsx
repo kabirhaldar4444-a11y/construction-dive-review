@@ -10,7 +10,6 @@ import {
   companyById,
   formatDate,
   projectById,
-  projects,
   stories,
 } from '@/lib/site-data';
 
@@ -119,38 +118,6 @@ export default function HomePage() {
                 Read Featured Review
               </Link>
             </div>
-          </div>
-
-          <div className="hero-visual">
-            <aside className="hero-stats-card" aria-label="Journal coverage stats">
-              <div className="hero-stat-row">
-                <span className="hero-stat-icon is-orange">
-                  <Icon name="building" />
-                </span>
-                <div>
-                  <b>{projects.length}</b>
-                  <small>Projects Reviewed</small>
-                </div>
-              </div>
-              <div className="hero-stat-row">
-                <span className="hero-stat-icon is-teal">
-                  <Icon name="users" />
-                </span>
-                <div>
-                  <b>{companies.length}</b>
-                  <small>Global Companies</small>
-                </div>
-              </div>
-              <div className="hero-stat-row">
-                <span className="hero-stat-icon is-sage">
-                  <Icon name="globe" />
-                </span>
-                <div>
-                  <b>{regionCount}</b>
-                  <small>World Regions</small>
-                </div>
-              </div>
-            </aside>
           </div>
         </div>
       </section>
