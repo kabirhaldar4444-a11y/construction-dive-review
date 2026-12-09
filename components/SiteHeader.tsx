@@ -2,38 +2,18 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { Icon } from './Icons';
 import { SearchDialog } from './SearchDialog';
 
-export function SiteHeader() {
-  const pathname = usePathname() || '/';
-  const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
+export function SiteHeader({
+  mobileSidebarOpen,
+  onToggleMobileSidebar,
+}: {
+  mobileSidebarOpen: boolean;
+  onToggleMobileSidebar: () => void;
+}) {
   const [searchOpen, setSearchOpen] = useState(false);
-
-  const menuOpen = menuOpenPath === pathname;
-
-  const activeTab =
-    pathname === '/'
-      ? 'overview'
-      : pathname.startsWith('/projects') || pathname.startsWith('/project/')
-        ? 'projects'
-        : pathname.startsWith('/companies') || pathname.startsWith('/company/')
-          ? 'companies'
-          : pathname.startsWith('/news') || pathname.startsWith('/story/')
-            ? 'news'
-            : pathname.startsWith('/reviews')
-              ? 'reviews'
-              : pathname.startsWith('/about')
-                ? 'about'
-                : '';
-
-  useEffect(() => {
-    document.body.classList.toggle('menu-open', menuOpen);
-    return () => {
-      document.body.classList.remove('menu-open');
-    };
-  }, [menuOpen]);
+  const [searchScope, setSearchScope] = useState<'Companies' | 'Projects' | 'Reviews'>('Reviews');
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -47,100 +27,68 @@ export function SiteHeader() {
         e.preventDefault();
         setSearchOpen(true);
       }
-      if (e.key === 'Escape' && menuOpen) {
-        setMenuOpenPath(null);
-      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [menuOpen]);
+  }, []);
 
   return (
     <>
-      <header className="sitehead">
-        <div className="wrap header-inner">
-          <Link
-            className="brand"
-            href="/"
-            aria-label="Construction Review home"
-            onClick={() => setMenuOpenPath(null)}
-          >
-            <img src="/assets/mark.svg" alt="" width={40} height={40} />
-            <span>
-              <b>CONSTRUCTION REVIEW</b>
-              <small>BUILD • REVIEW • GROW</small>
-            </span>
-          </Link>
-
-          <nav aria-label="Main navigation" id="primary-nav">
-            <Link
-              href="/"
-              aria-current={activeTab === 'overview' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              Home
-            </Link>
-            <Link
-              href="/projects"
-              aria-current={activeTab === 'projects' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              Projects
-            </Link>
-            <Link
-              href="/companies"
-              aria-current={activeTab === 'companies' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              Companies
-            </Link>
-            <Link
-              href="/reviews"
-              aria-current={activeTab === 'reviews' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              Reviews
-            </Link>
-            <Link
-              href="/news"
-              aria-current={activeTab === 'news' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              News &amp; Insights
-            </Link>
-            <Link
-              href="/about"
-              aria-current={activeTab === 'about' ? 'page' : undefined}
-              onClick={() => setMenuOpenPath(null)}
-            >
-              About
-            </Link>
-          </nav>
-
-          <div className="tools">
+      <header className="ab-topbar">
+        <div className="ab-topbar-inner">
+          <div className="ab-topbar-left">
             <button
               type="button"
-              className="search-toggle search-pill-btn"
-              aria-label="Search Construction Review"
-              title="Search (press /)"
-              onClick={() => setSearchOpen(true)}
+              className="ab-mobile-menu-btn"
+              aria-label={mobileSidebarOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={mobileSidebarOpen}
+              onClick={onToggleMobileSidebar}
             >
-              <Icon name="search" />
-              <span>Search</span>
-              <kbd>/</kbd>
+              <Icon name={mobileSidebarOpen ? 'close' : 'menu'} />
             </button>
-            <button
-              type="button"
-              className="menu-toggle icon-button"
-              aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
-              aria-expanded={menuOpen}
-              aria-controls="primary-nav"
-              onClick={() =>
-                setMenuOpenPath((prev) => (prev === pathname ? null : pathname))
-              }
-            >
-              <Icon name={menuOpen ? 'close' : 'menu'} />
-            </button>
+            <Link className="ab-brand" href="/" aria-label="Construction Review home">
+              <span className="ab-brand-mark">
+                <img src="/assets/mark.svg" alt="" width={28} height={28} />
+              </span>
+              <span className="ab-brand-name">ConstructionReview</span>
+            </Link>
+          </div>
+
+          <div className="ab-search-bar-wrap">
+            <div className="ab-search-pill">
+              <button
+                type="button"
+                className="ab-search-trigger"
+                onClick={() => setSearchOpen(true)}
+                aria-label="Search companies, projects, and reviews"
+              >
+                <Icon name="search" />
+                <span className="ab-search-placeholder">
+                  Search <strong>Company</strong> or Project
+                </span>
+              </button>
+              <span className="ab-search-divider" aria-hidden="true" />
+              <label className="ab-search-scope">
+                <span className="sr-only">Search category</span>
+                <select
+                  value={searchScope}
+                  onChange={(e) =>
+                    setSearchScope(e.target.value as 'Companies' | 'Projects' | 'Reviews')
+                  }
+                  aria-label="Search scope"
+                >
+                  <option value="Reviews">Reviews</option>
+                  <option value="Companies">Companies</option>
+                  <option value="Projects">Projects</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div className="ab-topbar-right">
+            <Link href="/reviews" className="ab-topbar-cta">
+              Write a Review
+            </Link>
           </div>
         </div>
       </header>

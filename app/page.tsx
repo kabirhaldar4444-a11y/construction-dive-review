@@ -1,288 +1,218 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { HomeReviewsSection } from '@/components/HomeReviewsSection';
 import { Icon } from '@/components/Icons';
-import { NewsletterBanner } from '@/components/NewsletterBanner';
-import { TOTAL_REVIEWS, customerRatingByProject } from '@/lib/review-summaries';
+import { TOTAL_REVIEWS, employeeRatingByCompany } from '@/lib/review-summaries';
 import {
-  REGIONS,
+  PROJECT_COUNTRIES,
   companies,
   companyById,
-  formatDate,
   projectById,
-  stories,
+  projects,
 } from '@/lib/site-data';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'The Construction Brief | Construction Review',
+    absolute: 'Construction Review — Companies, Projects & Reviews',
   },
 };
 
 export default function HomePage() {
   const coverProject = projectById['tata-semiconductor-dholera'];
   const coverCompany = companyById[coverProject.company];
-  const coverSubcontractor = coverProject.subcontractor
-    ? companyById[coverProject.subcontractor]
-    : null;
-  const coverRating = customerRatingByProject[coverProject.id];
-  const regionCount = REGIONS.length - 1;
+  const featuredCompanies = companies.slice(0, 5);
 
   return (
-    <>
-      <section className="hero-band">
-        <img
-          className="hero-bg-photo"
-          src={`/assets/${coverProject.image}`}
-          alt={coverProject.alt}
-          fetchPriority="high"
-        />
-        <div className="hero-bg-scrim" aria-hidden="true" />
+    <div>
+      {/* Hero Banner */}
+      <section className="ab-home-banner">
+        <div>
+          <span className="ab-home-kicker">
+            <Icon name="globe" />
+            Global Construction Intelligence
+          </span>
+          <h1>Discover top construction companies, projects &amp; reviews</h1>
+          <p>
+            Explore verified project reviews, EPC contractor ratings, country-wise
+            infrastructure pipelines, and the Construction Review Choice Awards.
+          </p>
+          <div className="ab-home-actions">
+            <Link href="/companies" className="ab-btn-primary">
+              Explore Companies
+              <Icon name="arrow-right" />
+            </Link>
+            <Link href="/projects" className="ab-btn-secondary">
+              Browse Projects
+            </Link>
+            <Link href="/awards?year=2027" className="ab-btn-secondary">
+              <Icon name="award" />
+              CRCA 2027 Awards
+            </Link>
+          </div>
+        </div>
 
-        <div className="wrap hero-grid">
-          <div className="hero-copy">
-            <span className="hero-pill">
-              <span className="hero-pill-dot" aria-hidden="true" />
-              Global Construction Insights
-              <span className="hero-pill-dot" aria-hidden="true" />
-            </span>
-
-            <h1>
-              The Construction
-              <br />
-              <span className="hero-accent">Brief</span>
-            </h1>
-
-            <p className="hero-deck">
-              Real projects. Trusted reviews. Industry insights from around the
-              world.
+        <Link href={`/project/${coverProject.id}`} className="ab-home-spotlight">
+          <img src={`/assets/${coverProject.image}`} alt={coverProject.alt} />
+          <div className="ab-home-spotlight-body">
+            <small>Featured Project Review</small>
+            <h3>{coverProject.title}</h3>
+            <p>
+              {coverProject.place} · {coverCompany.name}
             </p>
+          </div>
+        </Link>
+      </section>
 
-            <div className="hero-date">
-              <Icon name="calendar" />
-              <time dateTime="2026-12-04">Friday, 4 December 2026</time>
-            </div>
-
-            <article className="hero-feature-glass">
-              <div className="hero-feature-top">
-                <span className="hero-feature-tag">
-                  <span aria-hidden="true" />
-                  Featured Review
-                </span>
-                <div className="hero-feature-specs">
-                  <span className="hero-spec-pill">₹91,000 Cr Investment</span>
-                  <span className="hero-spec-pill">50,000 Wafers/Mo</span>
-                  <span className="hero-spec-pill">Target: Aug 2027</span>
-                  {coverRating && (
-                    <span className="hero-spec-pill is-rating">
-                      <span aria-hidden="true">★</span>{' '}
-                      {coverRating.avg.toFixed(1)}/5 Rating
-                    </span>
-                  )}
-                </div>
-              </div>
-              <h2>
-                <Link href={`/project/${coverProject.id}`}>
-                  {coverProject.title}
-                </Link>
-              </h2>
-              <div className="hero-photo-meta">
-                <Icon name="pin" />
-                <span>
-                  {coverProject.place} · Contractor:{' '}
-                  <strong>{coverCompany.name}</strong>
-                  {coverSubcontractor && (
-                    <>
-                      {' '}
-                      · Subcontractor: <strong>{coverSubcontractor.name}</strong>
-                    </>
-                  )}
-                </span>
-              </div>
-            </article>
-
-            <div className="hero-actions">
-              <Link className="btn-primary" href="/projects">
-                Explore Projects
-                <Icon name="arrow-right" />
-              </Link>
-              <Link
-                className="btn-glass"
-                href={`/project/${coverProject.id}#project-facts`}
-              >
-                <Icon name="layers" />
-                About This Project
-              </Link>
-              <Link className="btn-white" href={`/project/${coverProject.id}`}>
-                <Icon name="book" />
-                Read Featured Review
-              </Link>
-            </div>
+      {/* Stats Strip */}
+      <section className="ab-stats-strip" aria-label="Platform highlights">
+        <div className="ab-stat-card">
+          <span className="ab-stat-icon">
+            <Icon name="building" />
+          </span>
+          <div>
+            <strong>{companies.length} Companies</strong>
+            <span>Global EPC &amp; Contractors</span>
+          </div>
+        </div>
+        <div className="ab-stat-card">
+          <span className="ab-stat-icon">
+            <Icon name="layers" />
+          </span>
+          <div>
+            <strong>{projects.length} Projects</strong>
+            <span>Active &amp; Completed Builds</span>
+          </div>
+        </div>
+        <div className="ab-stat-card">
+          <span className="ab-stat-icon">
+            <Icon name="star" />
+          </span>
+          <div>
+            <strong>{TOTAL_REVIEWS} Reviews</strong>
+            <span>Verified Reader &amp; Team Ratings</span>
+          </div>
+        </div>
+        <div className="ab-stat-card">
+          <span className="ab-stat-icon">
+            <Icon name="pin" />
+          </span>
+          <div>
+            <strong>{PROJECT_COUNTRIES.length} Countries</strong>
+            <span>Worldwide Project Coverage</span>
           </div>
         </div>
       </section>
 
-      <div className="wrap trust-strip-wrap">
-        <div className="trust-strip">
-          <div className="trust-item">
-            <span className="trust-badge teal">
-              <Icon name="globe" />
-            </span>
-            <div>
-              <small>Global Reach</small>
-              <b>{regionCount} World Regions</b>
-            </div>
-          </div>
-          <div className="trust-item">
-            <span className="trust-badge orange">
-              <Icon name="star" />
-            </span>
-            <div>
-              <small>Trusted Reviews</small>
-              <b>{TOTAL_REVIEWS} Reader Reviews</b>
-            </div>
-          </div>
-          <div className="trust-item">
-            <span className="trust-badge sage">
-              <Icon name="building" />
-            </span>
-            <div>
-              <small>Industry Partners</small>
-              <b>{companies.length} Leading Builders</b>
-            </div>
-          </div>
-          <div className="trust-item">
-            <span className="trust-badge sand">
-              <Icon name="shield" />
-            </span>
-            <div>
-              <small>Expert Insights</small>
-              <b>100% Engineering Focus</b>
-            </div>
-          </div>
-        </div>
+      {/* Main Feed + Right Rail */}
+      <div className="ab-sort-bar">
+        <h2 className="ab-page-title" style={{ fontSize: '1.25rem', margin: 0 }}>
+          Popular companies
+        </h2>
+        <Link href="/companies" className="ab-rail-link">
+          View all {companies.length} companies →
+        </Link>
       </div>
 
-      <div className="wrap">
-        <HomeReviewsSection />
+      <div className="ab-feed-grid">
+        <div className="ab-cards-stack">
+          {featuredCompanies.map((company) => {
+            const rating = employeeRatingByCompany[company.id];
+            const companyProjects = projects.filter(
+              (p) => p.company === company.id || p.subcontractor === company.id,
+            ).length;
+            const isHigh = (rating?.avg ?? 0) >= 4.5;
 
-        <section className="home-section" aria-labelledby="companies-focus-heading">
-          <div className="companies-showcase">
-            <div className="showcase-photo">
-              <img
-                src="/assets/new-terminal-one-jfk.jpg"
-                alt="New Terminal One construction at JFK representing major international contractors"
-                loading="lazy"
-              />
-              <span className="showcase-photo-accent" aria-hidden="true" />
+            return (
+              <article key={company.id} className="ab-company-card">
+                <div className="ab-card-top">
+                  <div className="ab-card-identity">
+                    <Link href={`/company/${company.id}`} className="ab-logo-box">
+                      <img src={company.logo} alt={company.name} />
+                    </Link>
+                    <div className="ab-card-title-row">
+                      <Link href={`/company/${company.id}`} className="ab-card-name">
+                        {company.name}
+                      </Link>
+                      {rating && (
+                        <div className="ab-rating-line">
+                          <span
+                            className={`ab-star-badge ${!isHigh ? 'is-amber' : ''}`}
+                          >
+                            ★ {rating.avg.toFixed(1)}
+                          </span>
+                          <span className="ab-rating-count">
+                            ({rating.count} verified reviews)
+                          </span>
+                        </div>
+                      )}
+                      <div className="ab-card-subtitle">
+                        {company.focus} | {company.country}
+                      </div>
+                    </div>
+                  </div>
+                  <Link href={`/company/${company.id}`} className="ab-follow-btn">
+                    View
+                  </Link>
+                </div>
+
+                <div className="ab-insight-bar">
+                  <span>Explore engineering roles, projects &amp; reviews</span>
+                  <Link href={`/company/${company.id}`}>View company →</Link>
+                </div>
+
+                <div className="ab-card-metrics">
+                  <Link href={`/reviews/employee/${company.id}`} className="ab-metric-item">
+                    <span className="ab-metric-val">{rating?.count ?? 0}</span>
+                    <span className="ab-metric-label">Reviews</span>
+                  </Link>
+                  <Link href={`/company/${company.id}`} className="ab-metric-item">
+                    <span className="ab-metric-val">{companyProjects}</span>
+                    <span className="ab-metric-label">Projects</span>
+                  </Link>
+                  <Link href={`/company/${company.id}`} className="ab-metric-item">
+                    <span className="ab-metric-val">{company.country}</span>
+                    <span className="ab-metric-label">Country</span>
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <aside className="ab-right-rail">
+          <div className="ab-rail-card">
+            <div className="ab-compare-visual">
+              <div className="ab-compare-circle">
+                <img src="/assets/logos/tata-projects.png" alt="Tata Projects" />
+              </div>
+              <span className="ab-compare-vs">Compare</span>
+              <div className="ab-compare-circle">
+                <img src="/assets/logos/bechtel.svg" alt="Bechtel" />
+              </div>
             </div>
+            <h2 className="ab-rail-title">
+              Side-by-side comparison to make informed career &amp; project decisions
+            </h2>
+            <Link href="/compare" className="ab-rail-link">
+              Compare companies →
+            </Link>
+          </div>
 
-            <div className="showcase-copy">
-              <p className="eyebrow">
-                <i />
-                Companies in focus
-              </p>
-              <h2 id="companies-focus-heading">
-                Leading Companies Building a Better Tomorrow
-              </h2>
-              <p className="showcase-deck">
-                Discover top global construction firms driving engineering
-                innovation, delivery packages, and civil excellence.
-              </p>
-              <Link className="btn-primary" href="/companies">
-                Explore Companies
-                <Icon name="arrow-right" />
-              </Link>
-            </div>
-
-            <div className="company-mini-grid">
-              {companies.map((company) => (
+          <div className="ab-rail-card">
+            <h2 className="ab-rail-title">Projects by Country</h2>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
+              {PROJECT_COUNTRIES.map((c) => (
                 <Link
-                  key={company.id}
-                  href={`/company/${company.id}`}
-                  className="company-mini-card"
+                  key={c.name}
+                  href={`/projects?country=${encodeURIComponent(c.name)}`}
+                  className="ab-filter-pill"
                 >
-                  <span className="company-logo-box">
-                    <img
-                      className="company-logo-img"
-                      src={company.logo}
-                      alt=""
-                      loading="lazy"
-                    />
-                  </span>
-                  <b>{company.short}</b>
+                  {c.name} ({c.count})
                 </Link>
               ))}
             </div>
           </div>
-        </section>
-
-        <section className="home-section" aria-labelledby="news-insights-heading">
-          <div className="news-spotlight-layout">
-            <div className="news-spotlight-intro">
-              <p className="eyebrow">
-                <i />
-                Latest news &amp; insights
-              </p>
-              <h2 id="news-insights-heading">Stay Informed</h2>
-              <p className="intro-copy">
-                Get the latest contract awards, construction milestones, and
-                forward plans from the companies we cover.
-              </p>
-              <Link className="section-link" href="/news">
-                View All News
-                <Icon name="arrow-right" />
-              </Link>
-            </div>
-
-            <div className="news-spotlight-grid">
-              {stories.slice(0, 3).map((story) => {
-                const linkedProject = projectById[story.project];
-                return (
-                  <article key={story.id} className="news-spot-card">
-                    <div className="news-spot-thumb">
-                      {linkedProject && (
-                        <Link
-                          href={`/story/${story.id}`}
-                          tabIndex={-1}
-                          aria-hidden="true"
-                        >
-                          <img
-                            src={`/assets/${linkedProject.image}`}
-                            alt=""
-                            loading="lazy"
-                          />
-                        </Link>
-                      )}
-                    </div>
-                    <div className="news-spot-body">
-                      <span className="news-date-pill">
-                        <Icon name="calendar" />
-                        <time dateTime={story.date}>{formatDate(story.date)}</time>
-                      </span>
-                      <h3>
-                        <Link href={`/story/${story.id}`}>{story.title}</Link>
-                      </h3>
-                      <div className="news-spot-foot">
-                        <span className="news-tag-pill">{story.tag}</span>
-                        <Link
-                          className="card-read-link"
-                          href={`/story/${story.id}`}
-                        >
-                          Read More
-                          <Icon name="arrow-right" />
-                        </Link>
-                      </div>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        <NewsletterBanner />
+        </aside>
       </div>
-    </>
+    </div>
   );
 }

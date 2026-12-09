@@ -1087,3 +1087,138 @@ export function formatDate(value: string): string {
     timeZone: 'UTC',
   }).format(new Date(value + 'T12:00:00Z'));
 }
+
+export function getProjectCountry(place: string): string {
+  if (place.includes(',')) {
+    return place.split(',').pop()!.trim();
+  }
+  return place.replace(/^Offshore\s+/i, '').trim();
+}
+
+export const PROJECT_COUNTRIES: { name: string; count: number }[] = (() => {
+  const counts = new Map<string, number>();
+  for (const project of projects) {
+    const country = getProjectCountry(project.place);
+    counts.set(country, (counts.get(country) ?? 0) + 1);
+  }
+  return Array.from(counts.entries())
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+})();
+
+export type TeamMember = {
+  id: string;
+  name: string;
+  role: string;
+  department: string;
+  location: string;
+  bio: string;
+  initials: string;
+  accent: string;
+};
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    id: 'arjun-mehta',
+    name: 'Arjun Mehta',
+    role: 'Editor-in-Chief',
+    department: 'Editorial & Engineering Reviews',
+    location: 'Mumbai, India',
+    bio: 'Leads global project review standards and civil-structural editorial verification across industrial, energy, and transport mega-projects.',
+    initials: 'AM',
+    accent: '#4f52ff',
+  },
+  {
+    id: 'elena-vance',
+    name: 'Elena Vance',
+    role: 'Head of Company Intelligence',
+    department: 'Contractor & EPC Research',
+    location: 'London, UK',
+    bio: 'Oversees EPC contractor attribution, joint-venture package mapping, and annual Construction Review Choice Awards methodology.',
+    initials: 'EV',
+    accent: '#0d9488',
+  },
+  {
+    id: 'rohan-kulkarni',
+    name: 'Rohan Kulkarni',
+    role: 'Lead Data & Ratings Analyst',
+    department: 'Reviews & Benchmarks',
+    location: 'Bengaluru, India',
+    bio: 'Builds verified reader and employee rating indices, sector benchmarks, and side-by-side company comparison metrics.',
+    initials: 'RK',
+    accent: '#ea580c',
+  },
+  {
+    id: 'claire-dubois',
+    name: 'Claire Dubois',
+    role: 'Senior Infrastructure Correspondent',
+    department: 'News & Plans',
+    location: 'Paris, France',
+    bio: 'Covers European and Middle Eastern LNG, clean-energy transmission, and aviation terminal programmes.',
+    initials: 'CD',
+    accent: '#7c3aed',
+  },
+];
+
+export type AwardEntry = {
+  rank: number;
+  companyId: string;
+  category: 'Mega Contractors' | 'Global EPCs' | 'Infrastructure & Energy' | 'Industrial Specialists';
+  badge: string;
+  highlight: string;
+};
+
+export type AwardEdition = {
+  year: '2027' | '2026' | '2025';
+  code: string;
+  title: string;
+  subtitle: string;
+  status: 'Open for Voting' | 'Winners Announced';
+  winners: AwardEntry[];
+};
+
+export const AWARD_EDITIONS: AwardEdition[] = [
+  {
+    year: '2027',
+    code: 'CRCA 2027',
+    title: 'Construction Review Choice Awards 2027',
+    subtitle: 'Rated by engineers, project managers, and industry teams worldwide.',
+    status: 'Open for Voting',
+    winners: [
+      { rank: 1, companyId: 'tata-projects', category: 'Mega Contractors', badge: 'Gold Leader', highlight: 'Semiconductor fabs, gigafactories & EPC execution' },
+      { rank: 2, companyId: 'larsen-toubro', category: 'Mega Contractors', badge: 'Top Rated', highlight: 'Highway corridors, ports & heavy civil engineering' },
+      { rank: 3, companyId: 'ferrovial', category: 'Global EPCs', badge: 'Top Rated', highlight: 'Airport terminals & international concessions' },
+      { rank: 4, companyId: 'bechtel', category: 'Global EPCs', badge: 'Top Rated', highlight: 'LNG liquefaction & mega energy complexes' },
+      { rank: 5, companyId: 'kajima', category: 'Industrial Specialists', badge: 'Top Rated', highlight: 'High-spec industrial & data center campuses' },
+      { rank: 6, companyId: 'clark', category: 'Industrial Specialists', badge: 'Top Rated', highlight: 'Clean-facility structural & civil subcontracting' },
+    ],
+  },
+  {
+    year: '2026',
+    code: 'CRCA 2026',
+    title: 'Construction Review Choice Awards 2026',
+    subtitle: 'Honouring the highest-rated construction and EPC firms based on 2026 verified reviews.',
+    status: 'Winners Announced',
+    winners: [
+      { rank: 1, companyId: 'larsen-toubro', category: 'Mega Contractors', badge: '2026 Winner', highlight: '96+ verified reviews across Indian mega-infrastructure' },
+      { rank: 2, companyId: 'tata-projects', category: 'Mega Contractors', badge: '2026 Winner', highlight: 'Leading ratings in safety, precision & schedule delivery' },
+      { rank: 3, companyId: 'bechtel', category: 'Global EPCs', badge: '2026 Winner', highlight: 'Top global score for Port Arthur LNG & refining' },
+      { rank: 4, companyId: 'saipem', category: 'Infrastructure & Energy', badge: '2026 Winner', highlight: 'Offshore deepwater & FLNG engineering excellence' },
+      { rank: 5, companyId: 'acciona', category: 'Infrastructure & Energy', badge: '2026 Winner', highlight: 'Grid transmission & renewable infrastructure delivery' },
+      { rank: 6, companyId: 'psp-projects', category: 'Industrial Specialists', badge: '2026 Winner', highlight: 'Smart city & commercial vertical build quality' },
+    ],
+  },
+  {
+    year: '2025',
+    code: 'CRCA 2025',
+    title: 'Construction Review Choice Awards 2025',
+    subtitle: 'Celebrating engineering reliability, workplace culture, and project delivery.',
+    status: 'Winners Announced',
+    winners: [
+      { rank: 1, companyId: 'ferrovial', category: 'Global EPCs', badge: '2025 Winner', highlight: 'JFK New Terminal One & global transport delivery' },
+      { rank: 2, companyId: 'tata-projects', category: 'Mega Contractors', badge: '2025 Winner', highlight: 'Fastest-growing industrial & fab EPC rating' },
+      { rank: 3, companyId: 'tecnicas-reunidas', category: 'Infrastructure & Energy', badge: '2025 Winner', highlight: 'Petrochemical & low-carbon methanol engineering' },
+      { rank: 4, companyId: 'fluor', category: 'Global EPCs', badge: '2025 Winner', highlight: 'Process engineering & complex modularisation' },
+    ],
+  },
+];
