@@ -4,12 +4,15 @@ import { AppShell } from '@/components/AppShell';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Construction Review — Companies, Projects & Reviews',
-    template: '%s | Construction Review',
+    default: 'Construction Drive Review — Companies, Projects & Reviews',
+    template: '%s | Construction Drive Review',
   },
   description:
-    'Construction Review covers the engineering, delivery, and companies behind construction projects around the world. Explore project reviews, company profiles, awards, news, and plans.',
-  icons: { icon: '/assets/mark.svg' },
+    'Construction Drive Review covers the engineering, delivery, and companies behind construction projects around the world. Explore project reviews, company profiles, awards, news, and plans.',
+  icons: {
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
+    shortcut: '/favicon.svg',
+  },
 };
 
 export const viewport: Viewport = {

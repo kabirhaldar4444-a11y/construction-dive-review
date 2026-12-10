@@ -2,18 +2,23 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Icon } from './Icons';
 import { SearchDialog } from './SearchDialog';
 
-export function SiteHeader({
-  mobileSidebarOpen,
-  onToggleMobileSidebar,
-}: {
-  mobileSidebarOpen: boolean;
-  onToggleMobileSidebar: () => void;
-}) {
+const NAV_LINKS = [
+  { href: '/', label: 'News', match: (p: string) => p === '/' || p.startsWith('/news') || p.startsWith('/story/') },
+  { href: '/projects', label: 'Projects', match: (p: string) => p.startsWith('/projects') || p.startsWith('/project/') },
+  { href: '/companies', label: 'Companies', match: (p: string) => p.startsWith('/companies') || p.startsWith('/company/') },
+  { href: '/reviews', label: 'Reviews', match: (p: string) => p.startsWith('/reviews') },
+  { href: '/awards', label: 'Awards', match: (p: string) => p.startsWith('/awards') },
+  { href: '/compare', label: 'Compare', match: (p: string) => p.startsWith('/compare') },
+];
+
+export function SiteHeader() {
+  const pathname = usePathname() || '/';
   const [searchOpen, setSearchOpen] = useState(false);
-  const [searchScope, setSearchScope] = useState<'Companies' | 'Projects' | 'Reviews'>('Reviews');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -34,62 +39,79 @@ export function SiteHeader({
 
   return (
     <>
-      <header className="ab-topbar">
-        <div className="ab-topbar-inner">
-          <div className="ab-topbar-left">
+      <header className="gcr-header">
+        <div className="gcr-container gcr-header-inner">
+          <Link className="gcr-brand" href="/" aria-label="Construction Drive Review home">
+            <span className="gcr-brand-code">CDR</span>
+            <span className="gcr-brand-divider" aria-hidden="true" />
+            <span className="gcr-brand-sub">
+              <span>Construction</span>
+              <span>Drive</span>
+              <span>Review</span>
+            </span>
+          </Link>
+
+          <nav className="gcr-nav" aria-label="Primary navigation">
+            {NAV_LINKS.map((item) => {
+              const active = item.match(pathname);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`gcr-nav-link ${active ? 'is-active' : ''}`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+
+          <div className="gcr-header-actions">
             <button
               type="button"
-              className="ab-mobile-menu-btn"
-              aria-label={mobileSidebarOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={mobileSidebarOpen}
-              onClick={onToggleMobileSidebar}
+              className="gcr-icon-btn"
+              onClick={() => setSearchOpen(true)}
+              aria-label="Search companies, projects, and news"
             >
-              <Icon name={mobileSidebarOpen ? 'close' : 'menu'} />
+              <Icon name="search" />
             </button>
-            <Link className="ab-brand" href="/" aria-label="Construction Review home">
-              <span className="ab-brand-mark">
-                <img src="/assets/mark.svg" alt="" width={28} height={28} />
-              </span>
-              <span className="ab-brand-name">ConstructionReview</span>
+            <Link href="/news" className="gcr-subscribe-btn">
+              <span>Subscribe</span>
+              <Icon name="mail" />
             </Link>
+            <button
+              type="button"
+              className="gcr-mobile-toggle"
+              aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={mobileMenuOpen}
+              onClick={() => setMobileMenuOpen((v) => !v)}
+            >
+              <Icon name={mobileMenuOpen ? 'close' : 'menu'} />
+            </button>
           </div>
+        </div>
 
-          <div className="ab-search-bar-wrap">
-            <div className="ab-search-pill">
-              <button
-                type="button"
-                className="ab-search-trigger"
-                onClick={() => setSearchOpen(true)}
-                aria-label="Search companies, projects, and reviews"
+        <div className={`gcr-mobile-drawer ${mobileMenuOpen ? 'is-open' : ''}`}>
+          {NAV_LINKS.map((item) => {
+            const active = item.match(pathname);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`gcr-nav-link ${active ? 'is-active' : ''}`}
+                onClick={() => setMobileMenuOpen(false)}
               >
-                <Icon name="search" />
-                <span className="ab-search-placeholder">
-                  Search <strong>Company</strong> or Project
-                </span>
-              </button>
-              <span className="ab-search-divider" aria-hidden="true" />
-              <label className="ab-search-scope">
-                <span className="sr-only">Search category</span>
-                <select
-                  value={searchScope}
-                  onChange={(e) =>
-                    setSearchScope(e.target.value as 'Companies' | 'Projects' | 'Reviews')
-                  }
-                  aria-label="Search scope"
-                >
-                  <option value="Reviews">Reviews</option>
-                  <option value="Companies">Companies</option>
-                  <option value="Projects">Projects</option>
-                </select>
-              </label>
-            </div>
-          </div>
-
-          <div className="ab-topbar-right">
-            <Link href="/reviews" className="ab-topbar-cta">
-              Write a Review
-            </Link>
-          </div>
+                {item.label}
+              </Link>
+            );
+          })}
+          <Link
+            href="/reviews"
+            className="gcr-nav-link"
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            Write a Review
+          </Link>
         </div>
       </header>
       <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />

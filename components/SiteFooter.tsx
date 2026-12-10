@@ -8,10 +8,10 @@ export function SiteFooter() {
         <div className="ab-footer-brand">
           <Link className="ab-footer-logo" href="/">
             <img src="/assets/mark.svg" alt="" width={22} height={22} />
-            <span>ConstructionReview</span>
+            <span>Construction Drive Review</span>
           </Link>
           <span className="ab-footer-copy">
-            © 2026 Construction Review. All rights reserved.
+            © 2026 Construction Drive Review. All rights reserved.
           </span>
         </div>
 

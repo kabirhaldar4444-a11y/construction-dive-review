@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
-  <rect x="2" y="38" width="44" height="5" rx="2.5" fill="#317371"/>
-  <path d="M5 35L17.5 7h7.5L12.5 35H5z" fill="#F67E04"/>
-  <path d="M17 35L29.5 7H37L24.5 35H17z" fill="#317371"/>
-  <path d="M29.5 35L39 14l6 10.5L39 35h-9.5z" fill="#A2B9A7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B2245"/>
+  <rect x="6" y="49" width="52" height="5" rx="2.5" fill="#0070F3"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5" fill="#FFFFFF">CDR</text>
 </svg>
