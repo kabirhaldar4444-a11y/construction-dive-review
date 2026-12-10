@@ -121,6 +121,7 @@ export default async function ProjectPage({
         </aside>
       </div>
       <ReaderReviews kind="customer" subject={project.id} />
+      <ReaderReviews kind="employee" subject={company.id} />
       {relatedStories.length > 0 && (
         <section className="related-block">
           <SectionHead
