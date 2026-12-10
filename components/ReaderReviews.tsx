@@ -50,7 +50,9 @@ function parseReviewer(displayName: string, kind: 'customer' | 'employee') {
 }
 
 function starText(rating: number): string {
-  return '★'.repeat(rating) + '☆'.repeat(5 - rating);
+  const full = Math.floor(rating);
+  const half = rating - full >= 0.5;
+  return '★'.repeat(full) + (half ? '½' : '') + '☆'.repeat(5 - full - (half ? 1 : 0));
 }
 
 const AVATAR_TONES = ['tone-teal', 'tone-orange', 'tone-sage', 'tone-umber'] as const;
@@ -133,8 +135,9 @@ export function ReaderReviews({
     if (data?.breakdown) return data.breakdown;
     const counts: Record<number, number> = { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0 };
     for (const item of data?.items ?? []) {
-      if (item.rating >= 1 && item.rating <= 5) {
-        counts[item.rating] = (counts[item.rating] || 0) + 1;
+      const bucket = Math.floor(item.rating);
+      if (bucket >= 1 && bucket <= 5) {
+        counts[bucket] = (counts[bucket] || 0) + 1;
       }
     }
     return counts;
@@ -143,7 +146,7 @@ export function ReaderReviews({
   const visibleItems = useMemo(() => {
     const list = data?.items ?? [];
     if (starFilter === null) return list;
-    return list.filter((item) => item.rating === starFilter);
+    return list.filter((item) => Math.floor(item.rating) === starFilter);
   }, [data, starFilter]);
 
   const subtitle =
