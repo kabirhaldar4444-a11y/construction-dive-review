@@ -31,7 +31,7 @@ export async function GET(request: Request) {
     return json({ error: 'Invalid page.' }, 400);
   }
   const user = await getChatGPTUser();
-  const size = 1000;
+  const size = 2000;
   const seeded = querySeedReviews(kind as 'customer' | 'employee', subject, page, size);
   return json({ ...seeded, myReview: null, signedIn: Boolean(user), page, size });
 }
