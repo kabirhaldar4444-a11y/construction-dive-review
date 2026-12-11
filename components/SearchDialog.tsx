@@ -3,6 +3,10 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Icon } from './Icons';
+import {
+  CONSTRUCTION_AWARDS_DIRECTORY,
+  VERIFIED_AWARD_WINNERS,
+} from '@/lib/awards-data';
 import { companies, companyById, formatDate, projects, stories } from '@/lib/site-data';
 
 type SearchEntry = {
@@ -54,7 +58,21 @@ export function SearchDialog({
         title: s.title,
         sub: formatDate(s.date),
         href: `/story/${s.id}`,
-        terms: [s.tag, s.deck, companyById[s.company].name, companyById[s.company].short],
+        terms: [s.tag, s.type, s.deck, companyById[s.company].name, companyById[s.company].short],
+      })),
+      ...VERIFIED_AWARD_WINNERS.map((w) => ({
+        kind: 'Award winner',
+        title: w.title,
+        sub: `${w.awardBody} (${w.year})`,
+        href: `/awards?tab=winners`,
+        terms: [w.contractor, w.location, w.category, w.distinction],
+      })),
+      ...CONSTRUCTION_AWARDS_DIRECTORY.slice(0, 60).map((a) => ({
+        kind: 'Award program',
+        title: a.name,
+        sub: a.region,
+        href: `/awards`,
+        terms: [a.region, a.deadline, a.awardingDate],
       })),
     ],
     [],

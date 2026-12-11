@@ -1,15 +1,17 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { NEWS_TYPES, stories } from '@/lib/site-data';
 import { NewsCard } from './NewsCard';
 
 export function NewsCatalog() {
   const [newsType, setNewsType] = useState<string>('All updates');
 
-  const selected = stories.filter(
-    (s) => newsType === 'All updates' || s.type === newsType,
-  );
+  const selected = useMemo(() => {
+    return [...stories]
+      .filter((s) => newsType === 'All updates' || s.type === newsType)
+      .sort((a, b) => b.date.localeCompare(a.date));
+  }, [newsType]);
 
   return (
     <>
@@ -34,4 +36,3 @@ export function NewsCatalog() {
     </>
   );
 }
-

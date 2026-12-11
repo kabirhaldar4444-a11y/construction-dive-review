@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumb } from '@/components/Breadcrumb';
+import { Icon } from '@/components/Icons';
 import { PageLead } from '@/components/PageLead';
 import { ProjectCard } from '@/components/ProjectCard';
 import {
@@ -37,6 +38,10 @@ export default async function StoryPage({
 
   const company = companyById[story.company];
   const project = projectById[story.project];
+  const heroImage =
+    story.image || `/assets/${project?.image || 'tata-semiconductor-dholera.jpg'}`;
+  const paragraphs =
+    story.paragraphs && story.paragraphs.length > 0 ? story.paragraphs : [story.body];
 
   return (
     <div className="wrap page-shell">
@@ -49,18 +54,37 @@ export default async function StoryPage({
         <span>·</span>
         <Link href={`/company/${company.id}`}>{company.name}</Link>
       </div>
+      <figure className="feature-image">
+        <img src={heroImage} alt={story.title} />
+      </figure>
       <div className="reading-layout story-layout">
         <article className="prose">
           <p className="intro">{story.deck}</p>
-          <p>{story.body}</p>
+          {paragraphs.map((para, i) => (
+            <p key={i}>{para}</p>
+          ))}
           <section className="assessment">
-            <h2>{story.type === 'Plans' ? 'The plan' : 'What follows'}</h2>
+            <h2>{story.type === 'Plans' ? 'The plan' : 'Highlights & outlook'}</h2>
             <p>{story.outlook}</p>
           </section>
+          {story.sourceUrl && (
+            <div style={{ marginTop: 22 }}>
+              <a
+                href={story.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ab-btn-primary"
+                style={{ background: 'var(--gcr-navy)' }}
+              >
+                Read full story
+                <Icon name="arrow-right" />
+              </a>
+            </div>
+          )}
         </article>
         <aside className="story-related">
           <div className="small-head">From the project desk</div>
-          <ProjectCard project={project} />
+          {project && <ProjectCard project={project} />}
         </aside>
       </div>
     </div>

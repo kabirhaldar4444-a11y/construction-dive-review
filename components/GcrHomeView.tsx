@@ -258,6 +258,50 @@ export function GcrHomeView() {
       {/* Interactive 36 Companies Directory (India + Global ENR Top 40) */}
       <GcrHomeDirectory />
 
+      {/* Compact Global & Indian Construction Awards Spotlight */}
+      <section className="gcr-directory-section" aria-labelledby="awards-spotlight-heading">
+        <div className="gcr-section-head">
+          <h2 id="awards-spotlight-heading" className="gcr-section-title">
+            Global &amp; Indian <span>Construction Awards</span>
+          </h2>
+          <Link href="/awards" className="gcr-view-all">
+            Explore All 300+ Awards <Icon name="arrow-right" />
+          </Link>
+        </div>
+
+        <div className="gcr-company-grid">
+          <Link href="/awards" className="gcr-company-card" style={{ textDecoration: 'none' }}>
+            <span className="gcr-badge-blue" style={{ width: 'fit-content' }}>DIRECTORY · 20 REGIONS</span>
+            <h3 className="gcr-company-name" style={{ fontSize: '1.05rem' }}>
+              Awards by Country &amp; Region
+            </h3>
+            <p style={{ fontSize: '0.84rem', color: 'var(--gcr-muted)', lineHeight: 1.5 }}>
+              Browse 300 international, US, UK, Middle East, Asia-Pacific, and European construction &amp; architecture awards with official entry deadlines.
+            </p>
+          </Link>
+
+          <Link href="/awards?tab=winners" className="gcr-company-card" style={{ textDecoration: 'none' }}>
+            <span className="gcr-badge-blue" style={{ width: 'fit-content' }}>2023–2026 HONORS</span>
+            <h3 className="gcr-company-name" style={{ fontSize: '1.05rem' }}>
+              Verified Winners (ENR, FIDIC, IABSE, CIDC)
+            </h3>
+            <p style={{ fontSize: '0.84rem', color: 'var(--gcr-muted)', lineHeight: 1.5 }}>
+              Filter verified global and Indian award winners across Bridges &amp; Tunnels, Airports &amp; Ports, Rail &amp; Highways, and Safety Excellence.
+            </p>
+          </Link>
+
+          <Link href="/news" className="gcr-company-card" style={{ textDecoration: 'none' }}>
+            <span className="gcr-badge-blue" style={{ width: 'fit-content' }}>CLARK CONSTRUCTION NEWS</span>
+            <h3 className="gcr-company-name" style={{ fontSize: '1.05rem' }}>
+              Latest Contractor &amp; Project Dispatches
+            </h3>
+            <p style={{ fontSize: '0.84rem', color: 'var(--gcr-muted)', lineHeight: 1.5 }}>
+              Read full Clark Construction news, stadium &amp; transit modernization updates, and Indian EPC dispatches sorted newest-first.
+            </p>
+          </Link>
+        </div>
+      </section>
+
       {/* Newsletter Subscribe */}
       <div id="subscribe" style={{ marginTop: 32 }}>
         <NewsletterBanner />

@@ -51,11 +51,14 @@ export type Story = {
   project: string;
   date: string;
   tag: string;
-  type: 'News' | 'Plans';
+  type: 'News' | 'Plans' | 'Clark Construction';
   title: string;
   deck: string;
   body: string;
   outlook: string;
+  image?: string;
+  paragraphs?: string[];
+  sourceUrl?: string;
 };
 
 export type PhotographyCredit = {
@@ -102,7 +105,7 @@ export const REGIONS = [
 
 export const COMPANY_REGIONS = ['All regions', 'Asia', 'Europe', 'Americas'] as const;
 
-export const NEWS_TYPES = ['All updates', 'News', 'Plans'] as const;
+export const NEWS_TYPES = ['All updates', 'News', 'Plans', 'Clark Construction'] as const;
 
 export const HOME_PICKED_IDS = [
   'tata-semiconductor-dholera',
@@ -1622,6 +1625,126 @@ export const projects: Project[] = [
 ];
 
 export const stories: Story[] = [
+  {
+    id: 'clark-chiefs-name-clark-aecom-construction-team-new-st',
+    company: 'clark',
+    project: 'tata-semiconductor-dholera',
+    date: '2026-11-10',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Chiefs Name Clark | AECOM to Construction Team for New Stadium Set to Open in 2031',
+    deck: 'KANSAS CITY, MO – On Wednesday, the Kansas City Chiefs named the joint venture of Clark Construction Group and AECOM (Clark | AECOM) to the construction team for the club’s new fixed-roof NFL stadium.',
+    body: 'KANSAS CITY, MO – On Wednesday, the Kansas City Chiefs named the joint venture of Clark Construction Group and AECOM (Clark | AECOM) to the construction team for the club’s new fixed-roof NFL stadium. Set to open in Wyandotte County, Kansas, in 2031, the 70,000-person venue will serve as the future home of the Chiefs, become a robust year-round entertainment destination, and anchor a vibrant mixed-use development.',
+    outlook: '“It is an incredible privilege to team with the Kansas City Chiefs and AECOM to begin the process of delivering this landmark project,” said Clark Group CEO, Lee DeLong. “This project represents an exciting new era for Kansas City, poised to transform the sports and entertainment experience for the region, and serve as a powerful catalyst for economic growth and community connection. We share a deep commitment to delivering a world-class venue that will serve Chiefs Kingdom for decades to come.”',
+    image: '/assets/news/clark-chiefs-name-clark-aecom-construction-team-.png',
+    paragraphs: ['KANSAS CITY, MO – On Wednesday, the Kansas City Chiefs named the joint venture of Clark Construction Group and AECOM (Clark | AECOM) to the construction team for the club’s new fixed-roof NFL stadium. Set to open in Wyandotte County, Kansas, in 2031, the 70,000-person venue will serve as the future home of the Chiefs, become a robust year-round entertainment destination, and anchor a vibrant mixed-use development.', 'The joint venture brings two of the sports industry’s premier venue builders together on one marquee project to transform the club’s ambitious stadium vision into fully executable construction plans that will drive economic growth throughout the region, create jobs, attract new investment, and deliver a bucket-list sports and entertainment venue for locals and visitors alike.', '“We are excited to have the Clark | AECOM team join us for our transformational stadium project that will benefit the entire region,” said Chiefs President Mark Donovan. “This milestone is indicative of the progress and continued momentum we’ve made with our project partners. As we finish the overall design, Clark | AECOM will help us advance the project further by identifying more certainty around project scope, budget, and scheduling. They understand our vision and have the expertise required for this scale of project, and we look forward to collaborating with them as we prepare for construction to begin.”', 'In this phase, the club, as well as the stadium designers, owners’ representative, and other key stakeholders are collaborating with the construction experts from Clark | AECOM to transform the initial stadium design concept into a buildable, permitted, budgeted, and constructible project.', '“It is an incredible privilege to team with the Kansas City Chiefs and AECOM to begin the process of delivering this landmark project,” said Clark Group CEO, Lee DeLong. “This project represents an exciting new era for Kansas City, poised to transform the sports and entertainment experience for the region, and serve as a powerful catalyst for economic growth and community connection. We share a deep commitment to delivering a world-class venue that will serve Chiefs Kingdom for decades to come.”'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/chiefs-name-clark-aecom-construction-team-new-stadium-set-open-2031',
+  },
+  {
+    id: 'clark-clark-construction-details-unique-puzzle-dc-metr',
+    company: 'clark',
+    project: 'agratas-gigafactory-sanand',
+    date: '2026-11-03',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
+    deck: 'Construction Dive | Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
+    body: 'Construction Dive | Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
+    outlook: 'Clark Construction continues advancing complex civil, transit, and landmark building programs across North America and specialist global partnerships.',
+    image: '/assets/news/clark-clark-construction-details-unique-puzzle-d.jpg',
+    paragraphs: ['Construction Dive | Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/clark-construction-details-unique-puzzle-dc-metro-upgrades',
+  },
+  {
+    id: 'clark-56-day-sprint-how-clark-modernized-wmatas-bethes',
+    company: 'clark',
+    project: 'tata-semiconductor-dholera',
+    date: '2026-10-28',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'The 56-Day Sprint: How Clark Modernized WMATA’s Bethesda and Grosvenor-Strathmore Stations',
+    deck: 'This summer, Clark Civil executed a high-stakes shutdown to safely and creatively deliver major structural upgrades for Washington, DC’s Metro system.',
+    body: 'This summer, Clark Civil executed a high-stakes shutdown to safely and creatively deliver major structural upgrades for Washington, DC’s Metro system. The Bethesda and Grosvenor-Strathmore Metro stations, vital transit hubs on the Washington Metropolitan Area Transit Authority’s (WMATA) Red Line, currently serve around 18,000 daily passengers altogether. To minimize impact to the traveling public and ensure these stations can accommodate the region’s growing demands, crews worked 24-7 to complete upgrades at the Bethesda and Grosvenor-Strathmore stations in just 56 days.',
+    outlook: 'Completing work on the aging infrastructure presented immediate physical and technical challenges. Because original site plans relied on hand-drawn schematics from the 1970s and 80s, field conditions frequently diverged from historical records. To maintain continuous momentum, real-time collaboration between Clark Civil, WMATA, architects, and structural engineers was critical. Discrepancies were resolved in hours rather than days, allowing crews to adapt structural connections on the fly without delays to the schedule.',
+    image: '/assets/news/clark-56-day-sprint-how-clark-modernized-wmatas-.png',
+    paragraphs: ['This summer, Clark Civil executed a high-stakes shutdown to safely and creatively deliver major structural upgrades for Washington, DC’s Metro system. The Bethesda and Grosvenor-Strathmore Metro stations, vital transit hubs on the Washington Metropolitan Area Transit Authority’s (WMATA) Red Line, currently serve around 18,000 daily passengers altogether. To minimize impact to the traveling public and ensure these stations can accommodate the region’s growing demands, crews worked 24-7 to complete upgrades at the Bethesda and Grosvenor-Strathmore stations in just 56 days.', 'The shutdown was the latest chapter in Clark’s 50-year history of work on the transportation network serving the nation’s capital. At the Bethesda station, crews constructed a new mezzanine to connect the Red Line with the Maryland Transit Administration’s (MTA) Purple Line light rail. Building on a precise 44-hour demolition executed in November, the team erected heavy steel, applied fireproofing, and placed structural concrete deep within the station. Concurrently, crews tackled the first major overhaul of the Grosvenor-Strathmore station since opening in 1984. Using specialized remote-demolition robots, the team removed over 18,000 square feet of platform tile and concrete topping slab, and replaced 1,200 linear feet of track edge along the 600-foot platform in less than two weeks.', 'Completing work on the aging infrastructure presented immediate physical and technical challenges. Because original site plans relied on hand-drawn schematics from the 1970s and 80s, field conditions frequently diverged from historical records. To maintain continuous momentum, real-time collaboration between Clark Civil, WMATA, architects, and structural engineers was critical. Discrepancies were resolved in hours rather than days, allowing crews to adapt structural connections on the fly without delays to the schedule.'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/56-day-sprint-how-clark-modernized-wmatas-bethesda-and-grosvenor-strathmore-stations',
+  },
+  {
+    id: 'clark-clark-120-2006-2015-new-frontiers-technology-and',
+    company: 'clark',
+    project: 'agratas-gigafactory-sanand',
+    date: '2026-11-24',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Clark 120: 2006 - 2015 New Frontiers, Technology, and Infrastructure',
+    deck: 'Join John O\'Keefe as we step into a new century of innovation. Inside this edition, dive into our most defining work—including major military builds, skyline-shaping convention centers, and the nation’s first LEED-certified stadium.',
+    body: 'Join John O\'Keefe as we step into a new century of innovation. Inside this edition, dive into our most defining work—including major military builds, skyline-shaping convention centers, and the nation’s first LEED-certified stadium. You’ll also discover how the launch of C3M expanded our specialized expertise, alongside the debut of our Strategic Partnership Program.',
+    outlook: 'Clark Construction continues advancing complex civil, transit, and landmark building programs across North America and specialist global partnerships.',
+    image: '/assets/tata-semiconductor-dholera.jpg',
+    paragraphs: ['Join John O\'Keefe as we step into a new century of innovation. Inside this edition, dive into our most defining work—including major military builds, skyline-shaping convention centers, and the nation’s first LEED-certified stadium. You’ll also discover how the launch of C3M expanded our specialized expertise, alongside the debut of our Strategic Partnership Program.'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/clark-120-2006-2015-new-frontiers-technology-and-infrastructure',
+  },
+  {
+    id: 'clark-amtraks-ambitious-plans-chicago-union-station-ge',
+    company: 'clark',
+    project: 'tata-semiconductor-dholera',
+    date: '2026-11-17',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
+    deck: 'ENR | Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
+    body: 'ENR | Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
+    outlook: 'Clark Construction continues advancing complex civil, transit, and landmark building programs across North America and specialist global partnerships.',
+    image: '/assets/news/clark-amtraks-ambitious-plans-chicago-union-stat.png',
+    paragraphs: ['ENR | Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/amtraks-ambitious-plans-chicago-union-station-get-rolling',
+  },
+  {
+    id: 'clark-pimlico-race-course-redevelopment-shows-progress',
+    company: 'clark',
+    project: 'agratas-gigafactory-sanand',
+    date: '2026-11-17',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Pimlico Race Course Redevelopment Shows Progress in Exciting Transformation',
+    deck: 'WBALTV: Pimlico Race Course Redevelopment Shows Progress in an Exciting Transformation',
+    body: 'WBALTV: Pimlico Race Course Redevelopment Shows Progress in an Exciting Transformation',
+    outlook: 'Clark Construction continues advancing complex civil, transit, and landmark building programs across North America and specialist global partnerships.',
+    image: '/assets/news/clark-pimlico-race-course-redevelopment-shows-pr.png',
+    paragraphs: ['WBALTV: Pimlico Race Course Redevelopment Shows Progress in an Exciting Transformation'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/pimlico-race-course-redevelopment-shows-progress-exciting-transformation',
+  },
+  {
+    id: 'clark-clark-construction-launches-crafting-futures-beh',
+    company: 'clark',
+    project: 'tata-semiconductor-dholera',
+    date: '2026-11-04',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: 'Clark Construction Launches Crafting Futures: Behind the Fence Jobsite Tour Series',
+    deck: 'Jobsite tour and networking provide local students direct access to industry professionals, career opportunities, and world-class craftsmanship.Clark launched the Crafting Futures initiative in 2024 to turn active jobsites into live classrooms, introducing students directly to high-demand trades thr',
+    body: 'Jobsite tour and networking provide local students direct access to industry professionals, career opportunities, and world-class craftsmanship.',
+    outlook: 'Once complete, the facility will serve as the operational backbone for WMATA’s zero-emission bus fleet, supporting reliable, clean transit across all eight District wards. The Northern Bus Garage project transforms the existing 1906 maintenance garage into a massive 10,000-ton, steel-frame facility. The three-story structure includes 19 maintenance bays, a wash bay, administrative offices, retail space, and rooftop parking.',
+    image: '/assets/news/clark-clark-construction-launches-crafting-futur.png',
+    paragraphs: ['Jobsite tour and networking provide local students direct access to industry professionals, career opportunities, and world-class craftsmanship.', 'Clark launched the Crafting Futures initiative in 2024 to turn active jobsites into live classrooms, introducing students directly to high-demand trades through field mentorship. On October 17, 2026, the company welcomed more than 70 high school students, young adults, educators, and parents to the WMATA Northern Bus Garage for the inaugural Crafting Futures: Behind the Fence tour.', 'Before stepping onto the jobsite, guests gathered to hear from project leadership. Kris Manning and WMATA Chief Infrastructure Officer Theresa Impastato outlined the community-first partnership driving the development, while Clark Civil Project Executive Abdul Al-Abbadi detailed the site’s historic transition from a 1906 streetcar barn into a modern electric bus facility.', '"A career in the skilled trades is a legitimate Plan A," said Kris Manning. "These are enduring professions that provide rapid advancement and six-figure earning potential without the burden of college debt. Construction gives you the unique opportunity to build what matters and leave a lasting legacy right here in your community."', 'Once complete, the facility will serve as the operational backbone for WMATA’s zero-emission bus fleet, supporting reliable, clean transit across all eight District wards. The Northern Bus Garage project transforms the existing 1906 maintenance garage into a massive 10,000-ton, steel-frame facility. The three-story structure includes 19 maintenance bays, a wash bay, administrative offices, retail space, and rooftop parking.'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/clark-construction-launches-crafting-futures-behind-fence-jobsite-tour-series',
+  },
+  {
+    id: 'clark-410-n-elizabeth-completes-geothermal-boring',
+    company: 'clark',
+    project: 'agratas-gigafactory-sanand',
+    date: '2026-11-02',
+    tag: 'Clark Construction',
+    type: 'Clark Construction',
+    title: '410 N. Elizabeth Completes Geothermal Boring',
+    deck: 'Urbanize | 410 N. Elizabeth Completes Geothermal Boring',
+    body: 'Urbanize | 410 N. Elizabeth Completes Geothermal Boring',
+    outlook: 'Clark Construction continues advancing complex civil, transit, and landmark building programs across North America and specialist global partnerships.',
+    image: '/assets/tata-semiconductor-dholera.jpg',
+    paragraphs: ['Urbanize | 410 N. Elizabeth Completes Geothermal Boring'],
+    sourceUrl: 'https://www.clarkconstruction.com/news/410-n-elizabeth-completes-geothermal-boring',
+  },
   {
     id: 'tata-dholera-semiconductor-progress',
     company: 'tata-projects',
