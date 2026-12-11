@@ -51,7 +51,7 @@ export type Story = {
   project: string;
   date: string;
   tag: string;
-  type: 'News' | 'Plans' | 'Clark Construction';
+  type: 'News' | 'Plans';
   title: string;
   deck: string;
   body: string;
@@ -105,7 +105,7 @@ export const REGIONS = [
 
 export const COMPANY_REGIONS = ['All regions', 'Asia', 'Europe', 'Americas'] as const;
 
-export const NEWS_TYPES = ['All updates', 'News', 'Plans', 'Clark Construction'] as const;
+export const NEWS_TYPES = ['All updates', 'News', 'Plans'] as const;
 
 export const HOME_PICKED_IDS = [
   'tata-semiconductor-dholera',
@@ -1631,7 +1631,7 @@ export const stories: Story[] = [
     project: 'tata-semiconductor-dholera',
     date: '2026-11-10',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Chiefs Name Clark | AECOM to Construction Team for New Stadium Set to Open in 2031',
     deck: 'KANSAS CITY, MO – On Wednesday, the Kansas City Chiefs named the joint venture of Clark Construction Group and AECOM (Clark | AECOM) to the construction team for the club’s new fixed-roof NFL stadium.',
     body: 'KANSAS CITY, MO – On Wednesday, the Kansas City Chiefs named the joint venture of Clark Construction Group and AECOM (Clark | AECOM) to the construction team for the club’s new fixed-roof NFL stadium. Set to open in Wyandotte County, Kansas, in 2031, the 70,000-person venue will serve as the future home of the Chiefs, become a robust year-round entertainment destination, and anchor a vibrant mixed-use development.',
@@ -1646,7 +1646,7 @@ export const stories: Story[] = [
     project: 'agratas-gigafactory-sanand',
     date: '2026-11-03',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
     deck: 'Construction Dive | Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
     body: 'Construction Dive | Clark Construction Details ‘Unique Puzzle’ in DC Metro Upgrades',
@@ -1661,7 +1661,7 @@ export const stories: Story[] = [
     project: 'tata-semiconductor-dholera',
     date: '2026-10-28',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'The 56-Day Sprint: How Clark Modernized WMATA’s Bethesda and Grosvenor-Strathmore Stations',
     deck: 'This summer, Clark Civil executed a high-stakes shutdown to safely and creatively deliver major structural upgrades for Washington, DC’s Metro system.',
     body: 'This summer, Clark Civil executed a high-stakes shutdown to safely and creatively deliver major structural upgrades for Washington, DC’s Metro system. The Bethesda and Grosvenor-Strathmore Metro stations, vital transit hubs on the Washington Metropolitan Area Transit Authority’s (WMATA) Red Line, currently serve around 18,000 daily passengers altogether. To minimize impact to the traveling public and ensure these stations can accommodate the region’s growing demands, crews worked 24-7 to complete upgrades at the Bethesda and Grosvenor-Strathmore stations in just 56 days.',
@@ -1676,7 +1676,7 @@ export const stories: Story[] = [
     project: 'agratas-gigafactory-sanand',
     date: '2026-11-24',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Clark 120: 2006 - 2015 New Frontiers, Technology, and Infrastructure',
     deck: 'Join John O\'Keefe as we step into a new century of innovation. Inside this edition, dive into our most defining work—including major military builds, skyline-shaping convention centers, and the nation’s first LEED-certified stadium.',
     body: 'Join John O\'Keefe as we step into a new century of innovation. Inside this edition, dive into our most defining work—including major military builds, skyline-shaping convention centers, and the nation’s first LEED-certified stadium. You’ll also discover how the launch of C3M expanded our specialized expertise, alongside the debut of our Strategic Partnership Program.',
@@ -1691,7 +1691,7 @@ export const stories: Story[] = [
     project: 'tata-semiconductor-dholera',
     date: '2026-11-17',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
     deck: 'ENR | Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
     body: 'ENR | Amtrak\'s Ambitious Plans for Chicago Union Station Get Rolling',
@@ -1706,7 +1706,7 @@ export const stories: Story[] = [
     project: 'agratas-gigafactory-sanand',
     date: '2026-11-17',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Pimlico Race Course Redevelopment Shows Progress in Exciting Transformation',
     deck: 'WBALTV: Pimlico Race Course Redevelopment Shows Progress in an Exciting Transformation',
     body: 'WBALTV: Pimlico Race Course Redevelopment Shows Progress in an Exciting Transformation',
@@ -1721,7 +1721,7 @@ export const stories: Story[] = [
     project: 'tata-semiconductor-dholera',
     date: '2026-11-04',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: 'Clark Construction Launches Crafting Futures: Behind the Fence Jobsite Tour Series',
     deck: 'Jobsite tour and networking provide local students direct access to industry professionals, career opportunities, and world-class craftsmanship.Clark launched the Crafting Futures initiative in 2024 to turn active jobsites into live classrooms, introducing students directly to high-demand trades thr',
     body: 'Jobsite tour and networking provide local students direct access to industry professionals, career opportunities, and world-class craftsmanship.',
@@ -1736,7 +1736,7 @@ export const stories: Story[] = [
     project: 'agratas-gigafactory-sanand',
     date: '2026-11-02',
     tag: 'Clark Construction',
-    type: 'Clark Construction',
+    type: 'News',
     title: '410 N. Elizabeth Completes Geothermal Boring',
     deck: 'Urbanize | 410 N. Elizabeth Completes Geothermal Boring',
     body: 'Urbanize | 410 N. Elizabeth Completes Geothermal Boring',

@@ -46,7 +46,14 @@ export function GcrHomeView() {
   const miniBottom = projectById['zojila-tunnel-meil'];
 
   const sidebarProjects = SIDEBAR_PROJECT_IDS.map((id) => projectById[id]).filter(Boolean);
-  const latestStories = stories.slice(0, 6);
+  const latestStories = [...stories]
+    .sort((a, b) => {
+      const aClark = a.company === 'clark' ? 1 : 0;
+      const bClark = b.company === 'clark' ? 1 : 0;
+      if (aClark !== bClark) return bClark - aClark;
+      return b.date.localeCompare(a.date);
+    })
+    .slice(0, 6);
   const popularProjects = POPULAR_PROJECT_IDS.map((id) => projectById[id]).filter(Boolean);
 
   return (
@@ -203,7 +210,7 @@ export function GcrHomeView() {
                 <article key={story.id} className="gcr-news-card">
                   <Link href={`/story/${story.id}`} className="gcr-news-thumb">
                     <img
-                      src={`/assets/${proj?.image || 'tata-semiconductor-dholera.jpg'}`}
+                      src={story.image || `/assets/${proj?.image || 'tata-semiconductor-dholera.jpg'}`}
                       alt={proj?.alt || story.title}
                     />
                     <span className="gcr-badge-blue">{story.type}</span>

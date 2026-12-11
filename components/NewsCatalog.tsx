@@ -10,7 +10,12 @@ export function NewsCatalog() {
   const selected = useMemo(() => {
     return [...stories]
       .filter((s) => newsType === 'All updates' || s.type === newsType)
-      .sort((a, b) => b.date.localeCompare(a.date));
+      .sort((a, b) => {
+        const aClark = a.company === 'clark' ? 1 : 0;
+        const bClark = b.company === 'clark' ? 1 : 0;
+        if (aClark !== bClark) return bClark - aClark;
+        return b.date.localeCompare(a.date);
+      });
   }, [newsType]);
 
   return (
