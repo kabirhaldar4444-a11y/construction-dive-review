@@ -1637,7 +1637,7 @@ export const stories: Story[] = [
     deck: 'Formal MoU aligns international BIM/digital-twin engineering and modular delivery with India’s AMRUT 2.0 water supply and wastewater reuse mission.',
     body: 'Under a formal Memorandum of Understanding with India’s Ministry of Housing and Urban Affairs (MoHUA), Clark Construction provides capability building, lifecycle asset planning, and zero-incident safety governance to modernize urban water networks, expand wastewater treatment and reuse plants, and advance circular water security across Indian cities.',
     outlook: 'Inspect the signed MoU and institutional records in the Document Center at clark-asia.com/about/india-partnerships. For official MoHUA verification and inquiries, call 011-23783001.',
-    image: '/assets/gift-city-gujarat.jpg',
+    image: '/assets/news/clark-mohua-amrut-2026.jpg',
     paragraphs: [
       'Under a formal Memorandum of Understanding with India’s Ministry of Housing and Urban Affairs (MoHUA), Clark Construction provides capability building, lifecycle asset planning, and zero-incident safety governance to modernize urban water networks, expand wastewater treatment and reuse plants, and advance circular water security across Indian cities.',
     ],
