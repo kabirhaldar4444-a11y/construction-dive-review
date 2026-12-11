@@ -64,9 +64,38 @@ export default async function StoryPage({
             <p key={i}>{para}</p>
           ))}
           <section className="assessment">
-            <h2>{story.type === 'Plans' ? 'The plan' : 'Highlights & outlook'}</h2>
+            <h2>{story.type === 'Plans' ? 'The plan' : 'What comes next'}</h2>
             <p>{story.outlook}</p>
           </section>
+          {story.primarySources && story.primarySources.length > 0 && (
+            <section
+              style={{
+                marginTop: 18,
+                padding: '16px 20px',
+                borderRadius: 12,
+                background: '#F8FAFC',
+                border: '1px solid var(--gcr-border)',
+              }}
+            >
+              <h2 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--gcr-navy)', marginBottom: 10 }}>
+                Primary source records
+              </h2>
+              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                {story.primarySources.map((src) => (
+                  <li key={src.url}>
+                    <a
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: 'var(--gcr-blue)', fontWeight: 600, textDecoration: 'underline' }}
+                    >
+                      {src.label} ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           {story.sourceUrl && (
             <div style={{ marginTop: 22 }}>
               <a

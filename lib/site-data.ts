@@ -59,6 +59,7 @@ export type Story = {
   image?: string;
   paragraphs?: string[];
   sourceUrl?: string;
+  primarySources?: { label: string; url: string }[];
 };
 
 export type PhotographyCredit = {
@@ -1625,6 +1626,33 @@ export const projects: Project[] = [
 ];
 
 export const stories: Story[] = [
+  {
+    id: 'clark-mohua-amrut-2026',
+    company: 'clark',
+    project: 'tata-semiconductor-dholera',
+    date: '2026-12-08',
+    tag: 'MoHUA Partnership',
+    type: 'News',
+    title: 'Clark & MoHUA partner on AMRUT 2.0 water security and urban delivery',
+    deck: 'Formal MoU aligns international BIM/digital-twin engineering and modular delivery with India’s AMRUT 2.0 water supply and wastewater reuse mission.',
+    body: 'Under a formal Memorandum of Understanding with India’s Ministry of Housing and Urban Affairs (MoHUA), Clark Construction provides capability building, lifecycle asset planning, and zero-incident safety governance to modernize urban water networks, expand wastewater treatment and reuse plants, and advance circular water security across Indian cities.',
+    outlook: 'Inspect the signed MoU and institutional records in the Document Center at clark-asia.com/about/india-partnerships. For official MoHUA verification and inquiries, call 011-23783001.',
+    image: '/assets/gift-city-gujarat.jpg',
+    paragraphs: [
+      'Under a formal Memorandum of Understanding with India’s Ministry of Housing and Urban Affairs (MoHUA), Clark Construction provides capability building, lifecycle asset planning, and zero-incident safety governance to modernize urban water networks, expand wastewater treatment and reuse plants, and advance circular water security across Indian cities.',
+    ],
+    sourceUrl: 'https://clark-asia.com/about/india-partnerships',
+    primarySources: [
+      {
+        label: 'Clark Asia - MoHUA MoU & India Partnerships Document Center',
+        url: 'https://clark-asia.com/about/india-partnerships',
+      },
+      {
+        label: 'Clark Asia - Official Project Portfolio',
+        url: 'https://clark-asia.com/projects',
+      },
+    ],
+  },
   {
     id: 'clark-chiefs-name-clark-aecom-construction-team-new-st',
     company: 'clark',
