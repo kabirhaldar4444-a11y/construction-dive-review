@@ -979,7 +979,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Raghavendra Rao · Dholera, India',
-    body: 'Coordinating deep foundation piling and cleanroom slab tolerances with Tata Projects in Gujarat has been seamless thanks to Clark’s disciplined field QA sign-offs.',
+    body: 'Coordinating deep foundation piling and cleanroom slab tolerances with Tata Projects in Gujarat has been seamless thanks to Clark Construction’s disciplined field QA sign-offs.',
     updatedAt: d('2026-12-03'),
   },
   {
@@ -2729,7 +2729,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'tata-semiconductor-dholera',
     rating: 5,
     displayName: 'Vivaan Mir · Nagpur, India',
-    body: 'Schedule control throughout Tata Semiconductor Fabrication Facility (Industrial) by Tata Projects alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Schedule control throughout Tata Semiconductor Fabrication Facility (Industrial) by Tata Projects alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-07-28'),
   },
   {
@@ -2749,7 +2749,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'tata-semiconductor-dholera',
     rating: 4,
     displayName: 'Evelyn Krüger · Singapore',
-    body: 'Schedule control throughout Tata Semiconductor Fabrication Facility (Industrial) by Tata Projects alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Schedule control throughout Tata Semiconductor Fabrication Facility (Industrial) by Tata Projects alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-04-16'),
   },
   {
@@ -2779,7 +2779,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'agratas-gigafactory-sanand',
     rating: 4.5,
     displayName: 'Hardik Thakkar · Pune, India',
-    body: 'Commissioning readiness for Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Commissioning readiness for Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2025-02-08'),
   },
   {
@@ -2789,7 +2789,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'agratas-gigafactory-sanand',
     rating: 4.5,
     displayName: 'Meera Sengupta · Chennai, India',
-    body: 'Coordination on Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Coordination on Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2026-07-25'),
   },
   {
@@ -2809,7 +2809,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'agratas-gigafactory-sanand',
     rating: 4.5,
     displayName: 'Pranav Bose · Hyderabad, India',
-    body: 'Commissioning readiness for Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Commissioning readiness for Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-05-06'),
   },
   {
@@ -2849,7 +2849,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'agratas-gigafactory-sanand',
     rating: 4.5,
     displayName: 'Divya Hegde · Pune, India',
-    body: 'Schedule control throughout Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Schedule control throughout Agratas Battery Gigafactory (Power & Energy) by Tata Projects alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-01-14'),
   },
   {
@@ -2859,7 +2859,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'jamnagar-refinery-expansion',
     rating: 4.5,
     displayName: 'Rohan Venkataraman · Chennai, India',
-    body: 'Structural delivery on Reliance Jamnagar Refinery Expansion (Oil, Gas & LNG) by Bechtel alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Structural delivery on Reliance Jamnagar Refinery Expansion (Oil, Gas & LNG) by Bechtel alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2025-05-02'),
   },
   {
@@ -3019,7 +3019,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'bharatmala-pariyojana',
     rating: 4.5,
     displayName: 'Layla Thompson · Seoul, South Korea',
-    body: 'Commissioning readiness for Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark gave our asset management team clear weekly visibility into progress, risks, and handover. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Commissioning readiness for Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark Construction gave our asset management team clear weekly visibility into progress, risks, and handover. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-02-18'),
   },
   {
@@ -3039,7 +3039,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'bharatmala-pariyojana',
     rating: 4,
     displayName: 'Advik Subramanian · Dehradun, India',
-    body: 'Engineering discipline on Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Engineering discipline on Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-11-21'),
   },
   {
@@ -3049,7 +3049,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'bharatmala-pariyojana',
     rating: 4,
     displayName: 'Joseph Simmons · Tokyo, Japan',
-    body: 'Coordination on Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Coordination on Bharatmala Pariyojana – Highway Network (Transport & Ports) by L&T alongside specialist subcontractor Clark Construction handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2026-11-17'),
   },
   {
@@ -3099,7 +3099,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-port-development',
     rating: 4.5,
     displayName: 'Aarav Sharma · New Delhi, India',
-    body: 'Commissioning readiness for Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Commissioning readiness for Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-05-05'),
   },
   {
@@ -3119,7 +3119,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-port-development',
     rating: 5,
     displayName: 'Freja Mitchell · Tokyo, Japan',
-    body: 'Coordination on Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Coordination on Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-06-16'),
   },
   {
@@ -3139,7 +3139,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-port-development',
     rating: 4.5,
     displayName: 'Darshan Patel · Jaipur, India',
-    body: 'Quality assurance during Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Quality assurance during Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-08-15'),
   },
   {
@@ -3159,7 +3159,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-port-development',
     rating: 5,
     displayName: 'Ayaan Agarwal · Jaipur, India',
-    body: 'Safety governance across Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Safety governance across Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2025-01-14'),
   },
   {
@@ -3169,7 +3169,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-port-development',
     rating: 5,
     displayName: 'Swati Agarwal · Dehradun, India',
-    body: 'Field execution across Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Field execution across Vadhavan Port Development (Transport & Ports) by ITD Cementation alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2025-11-07'),
   },
   {
@@ -3828,7 +3828,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'customer',
     subject: 'coral-norte-flng',
     rating: 4.5,
-    displayName: 'Omar Clark · Johannesburg, South Africa',
+    displayName: 'Omar Clark Construction · Johannesburg, South Africa',
     body: 'Material staging and logistics for Coral Norte FLNG (Oil, Gas & LNG) by Technip Energies kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-02-13'),
   },
@@ -4299,7 +4299,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'mumbai-ahmedabad-hsr-station',
     rating: 4,
     displayName: 'Saanvi Bishnoi · Kochi, India',
-    body: 'Interface management on Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Interface management on Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-05-02'),
   },
   {
@@ -4319,7 +4319,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'mumbai-ahmedabad-hsr-station',
     rating: 5,
     displayName: 'Nitin Tiwari · New Delhi, India',
-    body: 'Interface management on Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Interface management on Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-08-23'),
   },
   {
@@ -4399,7 +4399,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'mumbai-ahmedabad-hsr-station',
     rating: 4,
     displayName: 'Mitesh Bisht · Hyderabad, India',
-    body: 'Commissioning readiness for Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Commissioning readiness for Mumbai–Ahmedabad High-Speed Rail Viaduct & Stations (Transport & Ports) by Shapoorji Pallonji alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2026-10-27'),
   },
   {
@@ -4489,7 +4489,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-breakwater-afcons',
     rating: 5,
     displayName: 'David Bennett · Nagoya, Japan',
-    body: 'Structural delivery on Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Structural delivery on Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2026-11-18'),
   },
   {
@@ -4499,7 +4499,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-breakwater-afcons',
     rating: 4.5,
     displayName: 'Sunita Pant · New Delhi, India',
-    body: 'Field execution across Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Field execution across Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2026-02-07'),
   },
   {
@@ -4519,7 +4519,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-breakwater-afcons',
     rating: 5,
     displayName: 'Nitin Mir · Surat, India',
-    body: 'Interface management on Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Interface management on Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2025-02-07'),
   },
   {
@@ -4529,7 +4529,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'vadhavan-breakwater-afcons',
     rating: 5,
     displayName: 'Madhuri Bansal · Ahmedabad, India',
-    body: 'Material staging and logistics for Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark gave our asset management team clear weekly visibility into progress, risks, and handover. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Material staging and logistics for Vadhavan Port 10.14 km Offshore Breakwater (Transport & Ports) by Afcons alongside specialist subcontractor Clark Construction gave our asset management team clear weekly visibility into progress, risks, and handover. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-01-17'),
   },
   {
@@ -4549,7 +4549,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'karwar-naval-base-seabird',
     rating: 4.5,
     displayName: 'Pallavi Yadav · Kochi, India',
-    body: 'Material staging and logistics for Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Material staging and logistics for Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2026-03-09'),
   },
   {
@@ -4579,7 +4579,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'karwar-naval-base-seabird',
     rating: 5,
     displayName: 'Jacob Sørensen · Seoul, South Korea',
-    body: 'Field execution across Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Field execution across Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-07-12'),
   },
   {
@@ -4589,7 +4589,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'karwar-naval-base-seabird',
     rating: 4,
     displayName: 'Advik Negi · Vadodara, India',
-    body: 'Commissioning readiness for Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Commissioning readiness for Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-05-23'),
   },
   {
@@ -4599,7 +4599,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'karwar-naval-base-seabird',
     rating: 4.5,
     displayName: 'Rajesh Nambiar · Chandigarh, India',
-    body: 'Schedule control throughout Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Schedule control throughout Project Seabird Phase IIA – Karwar Naval Base (Transport & Ports) by NCC Ltd alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-08-04'),
   },
   {
@@ -4619,7 +4619,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 5,
     displayName: 'Ishita Solanki · Lucknow, India',
-    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-04-10'),
   },
   {
@@ -4629,7 +4629,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 5,
     displayName: 'Bhavna Banerjee · Ahmedabad, India',
-    body: 'Material staging and logistics for Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Material staging and logistics for Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2026-02-14'),
   },
   {
@@ -4639,7 +4639,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 4.5,
     displayName: 'Aparna Gupta · Ahmedabad, India',
-    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2026-09-15'),
   },
   {
@@ -4679,7 +4679,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 5,
     displayName: 'Ritu Kulkarni · Dehradun, India',
-    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Safety governance across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2026-08-28'),
   },
   {
@@ -4719,7 +4719,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 4.5,
     displayName: 'Mahesh Reddy · Ahmedabad, India',
-    body: 'Field execution across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Field execution across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-06-01'),
   },
   {
@@ -4749,7 +4749,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'khavda-renewable-transmission',
     rating: 4,
     displayName: 'Lukas Krüger · Hong Kong',
-    body: 'Field execution across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Field execution across Khavda 765 kV Renewable Pooling Substations (Power & Energy) by KEC International alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-07-26'),
   },
   {
@@ -4789,7 +4789,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'surat-metro-corridor',
     rating: 4,
     displayName: 'Neha Shetty · Dehradun, India',
-    body: 'Schedule control throughout Surat Metro Phase I – Elevated & Underground Corridor (Transport & Ports) by Kalpataru Projects alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Schedule control throughout Surat Metro Phase I – Elevated & Underground Corridor (Transport & Ports) by Kalpataru Projects alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2026-12-22'),
   },
   {
@@ -4839,7 +4839,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'surat-metro-corridor',
     rating: 5,
     displayName: 'Rohan Krishnan · Nagpur, India',
-    body: 'Engineering discipline on Surat Metro Phase I – Elevated & Underground Corridor (Transport & Ports) by Kalpataru Projects alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Engineering discipline on Surat Metro Phase I – Elevated & Underground Corridor (Transport & Ports) by Kalpataru Projects alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2026-11-20'),
   },
   {
@@ -4899,7 +4899,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 5,
     displayName: 'Mayur Wani · Chandigarh, India',
-    body: 'Field execution across Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Field execution across Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2025-07-23'),
   },
   {
@@ -4909,7 +4909,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 4.5,
     displayName: 'Krina Nair · Hyderabad, India',
-    body: 'Quality assurance during Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Quality assurance during Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-06-21'),
   },
   {
@@ -4929,7 +4929,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 5,
     displayName: 'Sandeep Pant · Lucknow, India',
-    body: 'Engineering discipline on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Engineering discipline on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2025-11-11'),
   },
   {
@@ -4939,7 +4939,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 4,
     displayName: 'Neha Chatterjee · Nagpur, India',
-    body: 'Structural delivery on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Structural delivery on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2026-09-13'),
   },
   {
@@ -4949,7 +4949,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 4.5,
     displayName: 'Gaurav Bose · Mumbai, India',
-    body: 'Interface management on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Interface management on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-11-13'),
   },
   {
@@ -4969,7 +4969,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'srinagar-satellite-township',
     rating: 4.5,
     displayName: 'Ishaan Pant · Nagpur, India',
-    body: 'Interface management on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Interface management on Srinagar Satellite Township (Rakh-e-Gund Aksha) (Smart Cities) by Dilip Buildcon alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2025-03-28'),
   },
   {
@@ -4999,7 +4999,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'ganga-expressway-irb',
     rating: 4,
     displayName: 'Sebastian Thompson · Tokyo, Japan',
-    body: 'Schedule control throughout Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Schedule control throughout Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2026-12-07'),
   },
   {
@@ -5009,7 +5009,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'ganga-expressway-irb',
     rating: 5,
     displayName: 'Kaito Lee · Seoul, South Korea',
-    body: 'Coordination on Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Coordination on Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-05-07'),
   },
   {
@@ -5029,7 +5029,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'ganga-expressway-irb',
     rating: 4.5,
     displayName: 'Sneha Hegde · Pune, India',
-    body: 'Quality assurance during Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Quality assurance during Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2026-06-08'),
   },
   {
@@ -5039,7 +5039,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'ganga-expressway-irb',
     rating: 5,
     displayName: 'Nitin Singh · Ahmedabad, India',
-    body: 'Schedule control throughout Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Schedule control throughout Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2025-04-28'),
   },
   {
@@ -5049,7 +5049,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'ganga-expressway-irb',
     rating: 4.5,
     displayName: 'Rachel Carter · Seoul, South Korea',
-    body: 'Quality assurance during Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Quality assurance during Ganga Expressway – Meerut to Budaun (Group 1) (Transport & Ports) by IRB Infra alongside specialist subcontractor Clark Construction delivered reliable documentation and as-built traceability ahead of commissioning sign-offs. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-10-12'),
   },
   {
@@ -5089,7 +5089,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'rishikesh-karnaprayag-tunnel',
     rating: 4,
     displayName: 'Pari Jadeja · Pune, India',
-    body: 'Interface management on Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Interface management on Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark Construction handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2025-08-12'),
   },
   {
@@ -5099,7 +5099,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'rishikesh-karnaprayag-tunnel',
     rating: 5,
     displayName: 'Mitesh Rawat · Hyderabad, India',
-    body: 'Material staging and logistics for Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Material staging and logistics for Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark Construction handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2026-06-07'),
   },
   {
@@ -5149,7 +5149,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'rishikesh-karnaprayag-tunnel',
     rating: 4.5,
     displayName: 'Kiara Sethi · Bengaluru, India',
-    body: 'Structural delivery on Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
+    body: 'Structural delivery on Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Subcontractor oversight and QA lab testing met our benchmark specifications.',
     updatedAt: d('2025-05-27'),
   },
   {
@@ -5159,7 +5159,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'rishikesh-karnaprayag-tunnel',
     rating: 5,
     displayName: 'Karan Chauhan · Jaipur, India',
-    body: 'Field execution across Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Field execution across Rishikesh–Karnaprayag Broad-Gauge Rail Tunnels (Transport & Ports) by HCC alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-10-02'),
   },
   {
@@ -5199,7 +5199,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'zojila-tunnel-meil',
     rating: 4.5,
     displayName: 'Krina Tiwari · Chandigarh, India',
-    body: 'Field execution across Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Turnkey coordination helped de-risk downstream equipment installation.',
+    body: 'Field execution across Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark Construction kept punch-list items transparent and resolved RFIs without stalling critical-path workfronts. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2026-11-24'),
   },
   {
@@ -5219,7 +5219,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'zojila-tunnel-meil',
     rating: 4.5,
     displayName: 'Shweta Rao · Hyderabad, India',
-    body: 'Coordination on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Coordination on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-01-01'),
   },
   {
@@ -5229,7 +5229,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'zojila-tunnel-meil',
     rating: 5,
     displayName: 'Jae-Hyun Thornton · Singapore',
-    body: 'Structural delivery on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Structural delivery on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2025-12-21'),
   },
   {
@@ -5259,7 +5259,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'zojila-tunnel-meil',
     rating: 4.5,
     displayName: 'Mahesh Patel · Chennai, India',
-    body: 'Material staging and logistics for Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark has stayed well aligned with our operational milestones and third-party inspection criteria. Overall workmanship and site housekeeping stand out compared with peer builds.',
+    body: 'Material staging and logistics for Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark Construction has stayed well aligned with our operational milestones and third-party inspection criteria. Overall workmanship and site housekeeping stand out compared with peer builds.',
     updatedAt: d('2025-04-23'),
   },
   {
@@ -5299,7 +5299,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'zojila-tunnel-meil',
     rating: 4,
     displayName: 'Rohan Bhosale · Pune, India',
-    body: 'Engineering discipline on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Engineering discipline on Zojila All-Weather Himalayan Road Tunnel (Transport & Ports) by MEIL alongside specialist subcontractor Clark Construction demonstrated strong accountability from early civil mobilization through systems integration. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-05-11'),
   },
   {
@@ -5309,7 +5309,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'delhi-vadodara-expressway',
     rating: 4.5,
     displayName: 'Shruti Bisht · Dehradun, India',
-    body: 'Material staging and logistics for Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Minor procurement bottlenecks were flagged early with workable recovery plans.',
+    body: 'Material staging and logistics for Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Minor procurement bottlenecks were flagged early with workable recovery plans.',
     updatedAt: d('2026-09-14'),
   },
   {
@@ -5339,7 +5339,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'delhi-vadodara-expressway',
     rating: 5,
     displayName: 'Rohan Meena · Kochi, India',
-    body: 'Material staging and logistics for Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
+    body: 'Material staging and logistics for Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark Construction balanced aggressive schedule targets with disciplined permit-to-work and environmental controls. Safety audit scores and zero-LTI streaks reflect genuine leadership on site.',
     updatedAt: d('2025-12-24'),
   },
   {
@@ -5349,7 +5349,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'delhi-vadodara-expressway',
     rating: 5,
     displayName: 'Kunal Bhat · Mumbai, India',
-    body: 'Safety governance across Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
+    body: 'Safety governance across Delhi–Vadodara Greenfield Expressway Packages (Transport & Ports) by G R Infra alongside specialist subcontractor Clark Construction maintained consistent concrete, structural steel, and MEP tolerances under tight site constraints. Communication between client engineers and site superintendents remained constructive.',
     updatedAt: d('2026-02-09'),
   },
   {
@@ -6268,7 +6268,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'customer',
     subject: 'hinkley-point-c-marine',
     rating: 5,
-    displayName: 'Logan Clark · Paris, France',
+    displayName: 'Logan Clark Construction · Paris, France',
     body: 'Structural delivery on Hinkley Point C – Offshore Cooling Marine Works (Power & Energy) by Balfour Beatty handled complex utility interfaces and heavy-lift logistics with minimal disruption to adjacent operations. Turnkey coordination helped de-risk downstream equipment installation.',
     updatedAt: d('2025-09-05'),
   },
@@ -6639,7 +6639,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Lukas Williams · Newark, USA',
-    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark Construction packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2026-12-10'),
   },
   {
@@ -6649,7 +6649,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Aoi Turner · Louisville, USA',
-    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. RFI turnaround and vendor expediting have improved noticeably over the past year.',
+    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark Construction packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. RFI turnaround and vendor expediting have improved noticeably over the past year.',
     updatedAt: d('2025-03-28'),
   },
   {
@@ -6659,7 +6659,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Joseph Harris · Boston, USA',
-    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. RFI turnaround and vendor expediting have improved noticeably over the past year.',
+    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark Construction packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. RFI turnaround and vendor expediting have improved noticeably over the past year.',
     updatedAt: d('2026-04-09'),
   },
   {
@@ -6669,7 +6669,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Garima Sethi · Lucknow, India',
-    body: 'Leading QA/QC inspections at Tata Semiconductor Fabrication Facility and peer Clark packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
+    body: 'Leading QA/QC inspections at Tata Semiconductor Fabrication Facility and peer Clark Construction packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
     updatedAt: d('2026-03-15'),
   },
   {
@@ -6679,7 +6679,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Camille Lee · Boston, USA',
-    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark Construction packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-08-01'),
   },
   {
@@ -6689,7 +6689,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Mette Hamilton · Louisville, USA',
-    body: 'Working on Tata Semiconductor Fabrication Facility and peer Clark packages provides modern digital tracking tools and steady career growth across mega-projects. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Working on Tata Semiconductor Fabrication Facility and peer Clark Construction packages provides modern digital tracking tools and steady career growth across mega-projects. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2026-09-21'),
   },
   {
@@ -6699,7 +6699,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Scarlett Richardson · Chicago, USA',
-    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. RFI turnaround and vendor expediting have improved noticeably over the past year.',
+    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark Construction packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. RFI turnaround and vendor expediting have improved noticeably over the past year.',
     updatedAt: d('2025-12-21'),
   },
   {
@@ -6709,7 +6709,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Wyatt Lee · Newark, USA',
-    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark packages is backed by clear BIM workflows, structured toolbox talks, and supportive senior directors. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark Construction packages is backed by clear BIM workflows, structured toolbox talks, and supportive senior directors. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2026-03-18'),
   },
   {
@@ -6719,7 +6719,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Sebastian Collins · Toronto, Canada',
-    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Executing structural workfronts at Tata Semiconductor Fabrication Facility and peer Clark Construction packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-09-05'),
   },
   {
@@ -6729,7 +6729,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Scarlett Wood · Washington, USA',
-    body: 'Working on Tata Semiconductor Fabrication Facility and peer Clark packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. RFI turnaround and vendor expediting have improved noticeably over the past year.',
+    body: 'Working on Tata Semiconductor Fabrication Facility and peer Clark Construction packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. RFI turnaround and vendor expediting have improved noticeably over the past year.',
     updatedAt: d('2026-04-08'),
   },
   {
@@ -6739,7 +6739,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Raymond Garcia · Toronto, Canada',
-    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark Construction packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2025-03-18'),
   },
   {
@@ -6749,7 +6749,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Satoshi Gray · Newark, USA',
-    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark Construction packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-01-21'),
   },
   {
@@ -6759,7 +6759,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Advik Jadeja · Chennai, India',
-    body: 'Leading QA/QC inspections at Tata Semiconductor Fabrication Facility and peer Clark packages provides modern digital tracking tools and steady career growth across mega-projects. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Leading QA/QC inspections at Tata Semiconductor Fabrication Facility and peer Clark Construction packages provides modern digital tracking tools and steady career growth across mega-projects. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-12-26'),
   },
   {
@@ -6769,7 +6769,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Saanvi Nair · Nagpur, India',
-    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark Construction packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-02-20'),
   },
   {
@@ -6779,7 +6779,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Sophia Carter · Boston, USA',
-    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark packages provides modern digital tracking tools and steady career growth across mega-projects. Good environment for civil, structural, and MEP professionals looking for landmark builds.',
+    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark Construction packages provides modern digital tracking tools and steady career growth across mega-projects. Good environment for civil, structural, and MEP professionals looking for landmark builds.',
     updatedAt: d('2026-08-20'),
   },
   {
@@ -6789,7 +6789,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Mia Richardson · Toronto, Canada',
-    body: 'Handling project controls and scheduling at Tata Semiconductor Fabrication Facility and peer Clark packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Handling project controls and scheduling at Tata Semiconductor Fabrication Facility and peer Clark Construction packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2025-02-17'),
   },
   {
@@ -6799,7 +6799,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Matthew Robinson · Boston, USA',
-    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Supporting field engineering at Tata Semiconductor Fabrication Facility and peer Clark Construction packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2025-07-02'),
   },
   {
@@ -6809,7 +6809,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Astrid Williams · Washington, USA',
-    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
+    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark Construction packages taught our crew disciplined planning around heavy lifts, tolerances, and multi-trade sequencing. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2026-12-27'),
   },
   {
@@ -6819,7 +6819,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Min-Jun Powell · Newark, USA',
-    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
+    body: 'Coordinating MEP and civil interfaces at Tata Semiconductor Fabrication Facility and peer Clark Construction packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
     updatedAt: d('2026-01-06'),
   },
   {
@@ -6829,7 +6829,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'Ren Hughes · Houston, USA',
-    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
+    body: 'Overseeing HSE compliance with Tata Semiconductor Fabrication Facility and peer Clark Construction packages emphasizes zero-harm safety culture and methodical handover checklists on every shift. Cross-disciplinary coordination keeps rework low even on fast-track schedules.',
     updatedAt: d('2026-03-07'),
   },
   {
@@ -6839,7 +6839,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 5,
     displayName: 'David Williams · New York, USA',
-    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark packages provides modern digital tracking tools and steady career growth across mega-projects. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark Construction packages provides modern digital tracking tools and steady career growth across mega-projects. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-11-24'),
   },
   {
@@ -6849,7 +6849,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     subject: 'clark',
     rating: 4.5,
     displayName: 'Avery Thomas · New York, USA',
-    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Site leadership backs engineers when enforcing quality and safety hold points.',
+    body: 'Managing site packages for Tata Semiconductor Fabrication Facility and peer Clark Construction packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Site leadership backs engineers when enforcing quality and safety hold points.',
     updatedAt: d('2026-11-25'),
   },
   {
@@ -9308,7 +9308,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'employee',
     subject: 'saipem',
     rating: 5,
-    displayName: 'Marco Clark · Madrid, Spain',
+    displayName: 'Marco Clark Construction · Madrid, Spain',
     body: 'Supporting field engineering at Uthmaniyah Gas Compression Plant and peer Saipem packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. Good environment for civil, structural, and MEP professionals looking for landmark builds.',
     updatedAt: d('2026-12-18'),
   },
@@ -13538,7 +13538,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'employee',
     subject: 'acs-hochtief',
     rating: 4,
-    displayName: 'Marc Clark · London, UK',
+    displayName: 'Marc Clark Construction · London, UK',
     body: 'Overseeing HSE compliance with Hudson River Gateway Tunnel Program and peer ACS / HOCHTIEF packages fosters practical problem-solving between design consultants, subcontractors, and field crews. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2025-04-20'),
   },
@@ -14978,7 +14978,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'employee',
     subject: 'balfour-beatty',
     rating: 4.5,
-    displayName: 'Abigail Clark · Milan, Italy',
+    displayName: 'Abigail Clark Construction · Milan, Italy',
     body: 'Supporting field engineering at Hinkley Point C – Offshore Cooling Marine Works and peer Balfour Beatty packages gives engineers hands-on exposure to large-scale, technically demanding infrastructure. RFI turnaround and vendor expediting have improved noticeably over the past year.',
     updatedAt: d('2026-12-15'),
   },
@@ -15098,7 +15098,7 @@ export const SEED_REVIEWS: SeedReview[] = [
     kind: 'employee',
     subject: 'balfour-beatty',
     rating: 4.5,
-    displayName: 'Lukas Clark · Warsaw, Poland',
+    displayName: 'Lukas Clark Construction · Warsaw, Poland',
     body: 'Working on Hinkley Point C – Offshore Cooling Marine Works and peer Balfour Beatty packages offers strong mentorship and transparent KPI tracking across design, procurement, and site teams. Long site hours during peak pours are balanced by strong team camaraderie and welfare support.',
     updatedAt: d('2026-02-01'),
   },
